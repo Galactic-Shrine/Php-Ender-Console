@@ -1,0 +1,5 @@
+{
+  "ender.console.commands": "Ender commands:",
+  "ender.console.unknown_command": "Unknown command: {name}",
+  "ender.console.command_failed": "Command failed."
+}

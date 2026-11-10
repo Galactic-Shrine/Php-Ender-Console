@@ -5,20 +5,31 @@ declare(strict_types=1);
 namespace GalacticShrine\Ender\Console;
 
 use GalacticShrine\Ender\Console\Command\CommandInterface;
+use GalacticShrine\Ender\Console\Command\InputCommandInterface;
+use GalacticShrine\Ender\Console\Input\Input;
 use GalacticShrine\Ender\Console\Output\OutputInterface;
+use GalacticShrine\Translation\Contracts\TranslatorInterface;
+use GalacticShrine\Translation\Contracts\TranslatableMessage;
 use Throwable;
 
 final class Application
 {
-    /** @var array<string, CommandInterface> */
+    /** @var array<string, CommandInterface|InputCommandInterface> */
     private array $Commands = [];
 
-    public function Add(CommandInterface $Command): void
+    public function __construct(
+        private readonly ?\Closure $ErrorLogger = null,
+        private readonly ?TranslatorInterface $Translator = null,
+        private readonly string $Locale = 'en',
+    ) {}
+
+    public function Add(CommandInterface|InputCommandInterface $Command): void
     {
         $Name = $Command->GetName();
         if (!preg_match('/\A[a-z][a-z0-9_-]*(?::[a-z][a-z0-9_-]*)*\z/D', $Name)) {
             throw new \InvalidArgumentException('Invalid command name.');
         }
+        if (isset($this->Commands[$Name])) { throw new \InvalidArgumentException('Duplicate command: ' . $Name); }
         $this->Commands[$Name] = $Command;
     }
 
@@ -26,22 +37,40 @@ final class Application
     public function Run(array $Arguments, OutputInterface $Output): int
     {
         $Name = array_shift($Arguments);
-        if ($Name === null || $Name === 'list' || $Name === '--help') {
-            $Output->Writeln('Ender commands:');
+        if ($Name === null || $Name === 'list' || $Name === '--help' || $Name === 'help' && $Arguments === []) {
+            $Output->Writeln($this->Text('ender.console.commands', 'Ender commands:'));
+            ksort($this->Commands);
             foreach ($this->Commands as $Command) {
                 $Output->Writeln('  ' . $Command->GetName() . ' - ' . $Command->GetDescription());
             }
             return 0;
         }
+        if ($Name === 'help') { $Name = array_shift($Arguments); }
         if (!isset($this->Commands[$Name])) {
-            $Output->Writeln('Unknown command: ' . $Name, true);
+            $Output->Writeln($this->Text('ender.console.unknown_command', 'Unknown command: {name}', ['name' => $Name ?? '(none)']), true);
             return 1;
         }
-        try { return $this->Commands[$Name]->Execute($Arguments, $Output); }
-        catch (Throwable $Error) {
-            // Public errors are intentionally generic; detailed logs belong to the application.
-            $Output->Writeln('Command failed.', true);
+        $Command = $this->Commands[$Name];
+        if (in_array('--help', $Arguments, true) || in_array('-h', $Arguments, true)) {
+            $Output->Writeln($Command->GetName() . ' - ' . $Command->GetDescription());
+            return 0;
+        }
+        try {
+            if ($Command instanceof InputCommandInterface) {
+                return $Command->ExecuteInput(Input::Parse($Arguments), $Output);
+            }
+            return $Command->Execute($Arguments, $Output);
+        } catch (Throwable $Error) {
+            if ($this->ErrorLogger !== null) { ($this->ErrorLogger)($Error); }
+            $Output->Writeln($this->Text('ender.console.command_failed', 'Command failed.'), true);
             return 1;
         }
+    }
+
+    /** @param array<string,string> $Parameters */
+    private function Text(string $Key, string $Fallback, array $Parameters = []): string
+    {
+        return (new TranslatableMessage($Key, $Parameters, $Fallback, 'console'))
+            ->Render($this->Translator, $this->Locale);
     }
 }
