@@ -25,6 +25,7 @@ final class StreamOutput implements OutputInterface
 
     public function Writeln(string $Text = '', bool $Error = false): void
     {
-        $this->Write($Text . PHP_EOL, $Error);
+        // Keep the same LF line endings as BufferedOutput on every platform.
+        $this->Write($Text . "\n", $Error);
     }
 }
