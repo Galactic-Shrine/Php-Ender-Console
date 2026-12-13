@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "命令执行失败。",
+  "ender.console.command_duplicate": "此名称的命令已经注册。",
+  "ender.console.command_name_invalid": "命令名称无效。",
+  "ender.console.option_invalid": "命令选项无效。",
+  "ender.console.output_unavailable": "命令输出不可用。",
+  "ender.console.output_write_failed": "无法写入命令输出。"
+}

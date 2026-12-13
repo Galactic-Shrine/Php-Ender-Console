@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">ಸೊಸೈಟಿ ಪ್ರಕ್ರಿಯೆ ನಡೆಯಿತು.</text>
+  <text key="ender.console.command_duplicate">ಇದರಿಂದಾಗಿ ಈ ಚಿತ್ರದಲ್ಲಿ ಈ ಚಿತ್ರದಲ್ಲಿ ಈ ಚಿತ್ರವನ್ನು ಬಿಡುಗಡೆ ಮಾಡಲಾಗಿದೆ.</text>
+  <text key="ender.console.command_name_invalid">‘ನಮ್ಮ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ‘ನಮ್ಮ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ‘ನಮ್ಮ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ’ ನಡೆಯಲಿದೆ.</text>
+  <text key="ender.console.option_invalid">ಒಂದು command option ಆಗಿದೆ.</text>
+  <text key="ender.console.output_unavailable">command output ಆಗಿರುವುದಿಲ್ಲ.</text>
+  <text key="ender.console.output_write_failed">ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರ.</text>
+</translations>

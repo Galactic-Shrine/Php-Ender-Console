@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Befehl fehlgeschlagen.",
+  "ender.console.command_duplicate": "Ein Befehl mit diesem Namen ist bereits registriert.",
+  "ender.console.command_name_invalid": "Der Befehlsname ist ungültig.",
+  "ender.console.option_invalid": "Eine Befehlsoption ist ungültig.",
+  "ender.console.output_unavailable": "Die Befehlsausgabe ist nicht verfügbar.",
+  "ender.console.output_write_failed": "Die Befehlsausgabe konnte nicht geschrieben werden."
+}

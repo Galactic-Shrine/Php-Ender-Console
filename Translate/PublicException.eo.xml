@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">La komando malsukcesis.</text>
+  <text key="ender.console.command_duplicate">La komando kun tiu nomo jam estas registrita.</text>
+  <text key="ender.console.command_name_invalid">La komandnomo estas malvalida.</text>
+  <text key="ender.console.option_invalid">Komandelekto estas malvalida.</text>
+  <text key="ender.console.output_unavailable">La komanda produktaĵo estas neatingebla.</text>
+  <text key="ender.console.output_write_failed">La komanda produktaĵo ne povus esti skribita.</text>
+</translations>

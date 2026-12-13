@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ne" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.console.command_failed" xml:space="preserve"><source>Command failed.</source><target>कमाण्ड असफल छ ।</target></trans-unit>
+      <trans-unit id="ender.console.command_duplicate" xml:space="preserve"><source>A command with this name is already registered.</source><target>यसका नाम र आदेश अब रजिस्टर हुने छ ।</target></trans-unit>
+      <trans-unit id="ender.console.command_name_invalid" xml:space="preserve"><source>The command name is invalid.</source><target>यो नाम अयोग्य हो ।</target></trans-unit>
+      <trans-unit id="ender.console.option_invalid" xml:space="preserve"><source>A command option is invalid.</source><target>एक आदेश विकल्प अयोग्य हो ।</target></trans-unit>
+      <trans-unit id="ender.console.output_unavailable" xml:space="preserve"><source>The command output is unavailable.</source><target>कमाण्ड उत्पादन उपलब्ध छैन ।</target></trans-unit>
+      <trans-unit id="ender.console.output_write_failed" xml:space="preserve"><source>The command output could not be written.</source><target>आदेशको परिणाम लिखित नै हो ।</target></trans-unit>
+    </body>
+  </file>
+</xliff>

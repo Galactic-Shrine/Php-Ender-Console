@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "د کمانډ ناکام.",
+  "ender.console.command_duplicate": "د دې نامو سره یو کمان د ثبت دی.",
+  "ender.console.command_name_invalid": "د کمانډ نام نلري.",
+  "ender.console.option_invalid": "د کمانې د اختیارات نلري دي.",
+  "ender.console.output_unavailable": "د کمانې خوندي نه ده.",
+  "ender.console.output_write_failed": "د کمانې نښلونه کولای شي نلري."
+}

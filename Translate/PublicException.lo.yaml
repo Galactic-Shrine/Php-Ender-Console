@@ -1,0 +1,6 @@
+ender.console.command_failed: "ການຝຶກອົບຮົມບໍ່ມີ"
+ender.console.command_duplicate: "ການບໍລິການທີ່ມີຊື່ສຽງນີ້ແມ່ນຖືກນໍາໃຊ້ໄດ້."
+ender.console.command_name_invalid: "ລະຫັດ QR ແມ່ນ invalid."
+ender.console.option_invalid: "ສະຫນັບສະຫນູນຄໍາແນະນໍາແມ່ນ invalid."
+ender.console.output_unavailable: "ສະຫນັບສະຫນູນການດໍາເນີນການ command ແມ່ນບໍ່ມີ."
+ender.console.output_write_failed: "ຄວາມຄິດເຫັນຂອງຄໍາແນະນໍາບໍ່ສາມາດຖືກນໍາໃຊ້ໄດ້."

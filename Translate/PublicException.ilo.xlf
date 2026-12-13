@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ilo" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.console.command_failed" xml:space="preserve"><source>Command failed.</source><target>Agbiruk iti command.</target></trans-unit>
+      <trans-unit id="ender.console.command_duplicate" xml:space="preserve"><source>A command with this name is already registered.</source><target>Agtawenak idi iti kadatayo a nomena.</target></trans-unit>
+      <trans-unit id="ender.console.command_name_invalid" xml:space="preserve"><source>The command name is invalid.</source><target>Nalawag ti nagan ket Invalid.</target></trans-unit>
+      <trans-unit id="ender.console.option_invalid" xml:space="preserve"><source>A command option is invalid.</source><target>Agtawenak idi iti inaramid iti opsiyon.</target></trans-unit>
+      <trans-unit id="ender.console.output_unavailable" xml:space="preserve"><source>The command output is unavailable.</source><target>Ti komando ket isu ket ti komando ket ti komando.</target></trans-unit>
+      <trans-unit id="ender.console.output_write_failed" xml:space="preserve"><source>The command output could not be written.</source><target>Kitaen dagiti ladawan ti komando.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

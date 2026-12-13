@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">El comandante faló.</text>
+  <text key="ender.console.command_duplicate">Un mandatu con esti nome ye ya rexistráu.</text>
+  <text key="ender.console.command_name_invalid">El nome de la comanda ye invalida.</text>
+  <text key="ender.console.option_invalid">Una opción de comando ye inadecuada.</text>
+  <text key="ender.console.output_unavailable">La salida del comando nun ye disponible.</text>
+  <text key="ender.console.output_write_failed">La salida del mandatu nun podía ser escrita.</text>
+</translations>

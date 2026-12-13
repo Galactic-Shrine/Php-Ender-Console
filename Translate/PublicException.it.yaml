@@ -1,0 +1,6 @@
+ender.console.command_failed: "Il comando non è riuscito."
+ender.console.command_duplicate: "Un comando con questo nome è già registrato."
+ender.console.command_name_invalid: "Il nome di comando non è valido."
+ender.console.option_invalid: "Un'opzione di comando non è valida."
+ender.console.output_unavailable: "L'output di comando non è disponibile."
+ender.console.output_write_failed: "L'output di comando non poteva essere scritto."

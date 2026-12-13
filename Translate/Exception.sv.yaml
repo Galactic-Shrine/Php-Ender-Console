@@ -1,0 +1,2 @@
+ender.console.unknown_command: "Okänd kommando: {name}"
+ender.console.command_failed: "Kommandot misslyckades."

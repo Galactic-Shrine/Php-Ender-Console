@@ -1,0 +1,6 @@
+ender.console.command_failed: "Lo comandament es fallut."
+ender.console.command_duplicate: "Un comandament amb aqueste nom es ja registrat."
+ender.console.command_name_invalid: "Lo nom de la comanda es invalid."
+ender.console.option_invalid: "Una opcion de comandament es invalida."
+ender.console.output_unavailable: "La sortida del comandament es pas disponible."
+ender.console.output_write_failed: "La partida de la comanda se pòt pas escriure."

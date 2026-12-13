@@ -1,0 +1,4 @@
+{
+  "ender.console.unknown_command": "أمر غير معروف: {name}",
+  "ender.console.command_failed": "فشل تنفيذ الأمر."
+}

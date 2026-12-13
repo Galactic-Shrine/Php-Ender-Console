@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Komanda nepavyko.</text>
+  <text key="ender.console.command_duplicate">Vadovybė šiuo vardu jau yra registruota.</text>
+  <text key="ender.console.command_name_invalid">Komandos pavadinimas neteisingas.</text>
+  <text key="ender.console.option_invalid">A komanda parinktis yra netinkama.</text>
+  <text key="ender.console.output_unavailable">@ info: whatsthis</text>
+  <text key="ender.console.output_write_failed">@ info: whatsthis</text>
+</translations>

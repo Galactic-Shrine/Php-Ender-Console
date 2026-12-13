@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "コマンドの実行に失敗しました。",
+  "ender.console.command_duplicate": "この名前のコマンドは既に登録されています。",
+  "ender.console.command_name_invalid": "コマンド名は無効です。",
+  "ender.console.option_invalid": "コマンドオプションは無効です。",
+  "ender.console.output_unavailable": "コマンド出力は利用できません。",
+  "ender.console.output_write_failed": "コマンド出力は記述できません。"
+}

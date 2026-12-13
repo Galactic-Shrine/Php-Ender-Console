@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Командир был неудач.</text>
+  <text key="ender.console.command_duplicate">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+  <text key="ender.console.command_name_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда</text>
+  <text key="ender.console.option_invalid">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы.</text>
+  <text key="ender.console.output_unavailable">Цитата килтереү индексы менән зарарланыу осрағы – 27,1 процент, вертикаль</text>
+  <text key="ender.console.output_write_failed">Цитата килтереү индексы ағымдағы йылдаң тәүге кварталы менән сағыштырғанда (</text>
+</translations>

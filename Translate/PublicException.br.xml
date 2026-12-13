@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Comandant e ga e ga.</text>
+  <text key="ender.console.command_duplicate">Un comando ar e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name.</text>
+  <text key="ender.console.command_name_invalid">D&#x27;aul e&#x27;l nom e&#x27;l nom e&#x27;l nom e&#x27;l nom e&#x27;l nom e&#x27;l nom</text>
+  <text key="ender.console.option_invalid">Un comando option e e non.</text>
+  <text key="ender.console.output_unavailable">Sa&#x27; e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.console.output_write_failed">Dean de comando se poet e non poet.</text>
+</translations>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="ender.console.command_failed">Фармон иҷро нашуд.</text>
+  <text key="ender.console.command_duplicate">Фармоне бо ин ном аллакай ба қайд гирифта шудааст.</text>
+  <text key="ender.console.command_name_invalid">Номи фармон нодуруст аст.</text>
+  <text key="ender.console.option_invalid">Яке аз имконоти фармон нодуруст аст.</text>
+  <text key="ender.console.output_unavailable">Натиҷаи фармон дастрас нест.</text>
+  <text key="ender.console.output_write_failed">Сабт кардани натиҷаи фармон муяссар нашуд.</text>
+</translations>

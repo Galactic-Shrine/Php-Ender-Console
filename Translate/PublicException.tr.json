@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Komut başarısız oldu.",
+  "ender.console.command_duplicate": "Bu isim ile bir komut zaten kayıtlıdır.",
+  "ender.console.command_name_invalid": "Komut adı geçersizdir.",
+  "ender.console.option_invalid": "Bir komut seçeneği geçersizdir.",
+  "ender.console.output_unavailable": "komut çıkışı mevcut değildir.",
+  "ender.console.output_write_failed": "komut çıkışı yazılamaz."
+}

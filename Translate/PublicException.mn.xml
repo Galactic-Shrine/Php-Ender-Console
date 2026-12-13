@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Командууд харах.</text>
+  <text key="ender.console.command_duplicate">Энэ нэртэй орд нь одоо бүртгэгдсэн байна.</text>
+  <text key="ender.console.command_name_invalid">Эдүүлбэр: Команд нэр Нэгдсэн байна.</text>
+  <text key="ender.console.option_invalid">Орчин сонголт ямар ч юм.</text>
+  <text key="ender.console.output_unavailable">Эдүүлбэр нь орчим нь үнэгүй байдаг.</text>
+  <text key="ender.console.output_write_failed">Эдүүлбэр нь орчим дээр бичсэн байж болох юм.</text>
+</translations>

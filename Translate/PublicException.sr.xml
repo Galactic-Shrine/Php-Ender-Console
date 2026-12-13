@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_duplicate">Налог са овим именом је већ регистрован.</text>
+  <text key="ender.console.command_name_invalid">Назив команде је немогућ.</text>
+  <text key="ender.console.option_invalid">Опција за команду је немогућа.</text>
+</translations>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">הפקודה נכשלה.</text>
+  <text key="ender.console.command_duplicate">פקודה עם השם הזה כבר רשומה.</text>
+  <text key="ender.console.command_name_invalid">שם הפיקוד הוא לא חוקי.</text>
+  <text key="ender.console.option_invalid">אפשרות פקודה היא לא חוקית.</text>
+  <text key="ender.console.output_unavailable">תפוקת הפקודה אינה זמינה.</text>
+  <text key="ender.console.output_write_failed">לא ניתן היה לכתוב את הפלט.</text>
+</translations>

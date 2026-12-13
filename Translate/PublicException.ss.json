@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Imikhiqizo Letihlobene",
+  "ender.console.command_duplicate": "Kuhlolwe kulungile nge-FSU.",
+  "ender.console.command_name_invalid": "Imikhiqizo Letihlobene",
+  "ender.console.option_invalid": "Imikhiqizo Letihlobene",
+  "ender.console.output_unavailable": "Imikhiqizo Letihlobene.",
+  "ender.console.output_write_failed": "Ukulinganiswa kwe-Command output ayikeza ku-akhawunti."
+}

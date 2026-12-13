@@ -1,0 +1,2 @@
+ender.console.unknown_command: "Bilinmeyen komut: {name}"
+ender.console.command_failed: "Komut başarısız oldu."

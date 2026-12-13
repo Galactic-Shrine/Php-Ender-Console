@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "အဆိုပါမေရိကန်မေရိကန်မေရိကန်",
+  "ender.console.command_duplicate": "အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ",
+  "ender.console.command_name_invalid": "အဆိုပါ Command Name ကို invalid ဖြစ်ပါသည်.",
+  "ender.console.option_invalid": "အဆိုပါ Command option ကို invalid ဖြစ်ပါသည်.",
+  "ender.console.output_unavailable": "အဆိုပါ Command Output ကိုရရှိနိုင်မဟုတ်။",
+  "ender.console.output_write_failed": "အဆိုပါ Command Output ကိုအမှတ်တံဆိပ်မရှိပါတယ်."
+}

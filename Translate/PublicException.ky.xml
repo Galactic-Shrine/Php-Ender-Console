@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Команда ийгиликсиз болуп калды.</text>
+  <text key="ender.console.command_duplicate">Мындай аталыштагы буйрук буга чейин эле катталган.</text>
+  <text key="ender.console.command_name_invalid">Команданын аталышы жараксыз.</text>
+  <text key="ender.console.option_invalid">Команданын варианты жараксыз.</text>
+  <text key="ender.console.output_unavailable">Команданын чыгарылышы жеткиликтүү эмес.</text>
+  <text key="ender.console.output_write_failed">Команданын чыгарылышын жазуу мүмкүн эмес болчу.</text>
+</translations>

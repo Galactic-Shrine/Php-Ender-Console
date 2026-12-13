@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Komandoak huts egin du.",
+  "ender.console.command_duplicate": "Izen hori duen komandoa jadanik erregistratuta dago.",
+  "ender.console.command_name_invalid": "Komando-izena ez da baliozkoa.",
+  "ender.console.option_invalid": "Komando-aukera baliogabea da.",
+  "ender.console.output_unavailable": "Komandoaren irteera ez dago erabilgarri.",
+  "ender.console.output_write_failed": "Ezin izan da komandoaren irteera idatzi."
+}

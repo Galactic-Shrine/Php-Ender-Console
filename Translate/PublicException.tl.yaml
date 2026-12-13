@@ -1,0 +1,6 @@
+ender.console.command_failed: "Nabigo ang utos."
+ender.console.command_duplicate: "Nairehistro na ang isang utos na may ganitong pangalan."
+ender.console.command_name_invalid: "Walang bisa ang command na pangalan."
+ender.console.option_invalid: "Walang bisa ang opsyon ng pag-uutos."
+ender.console.output_unavailable: "Ang command output ay hindi makuha."
+ender.console.output_write_failed: "Ang command output ay hindi maaaring isulat."

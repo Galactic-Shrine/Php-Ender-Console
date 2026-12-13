@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Kommandot misslyckades.",
+  "ender.console.command_duplicate": "Ett kommando med detta namn är redan registrerat.",
+  "ender.console.command_name_invalid": "kommandonamnet är ogiltigt.",
+  "ender.console.option_invalid": "Ett kommandoalternativ är ogiltigt.",
+  "ender.console.output_unavailable": "Kommandoutgången är inte tillgänglig.",
+  "ender.console.output_write_failed": "Kommandoutgången kunde inte skrivas."
+}

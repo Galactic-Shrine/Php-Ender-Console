@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Komandoak huts egin du.</text>
+  <text key="ender.console.command_duplicate">Izen hori duen komandoa jadanik erregistratuta dago.</text>
+  <text key="ender.console.command_name_invalid">Komando-izena ez da baliozkoa.</text>
+  <text key="ender.console.option_invalid">Komando-aukera baliogabea da.</text>
+  <text key="ender.console.output_unavailable">Komandoaren irteera ez dago erabilgarri.</text>
+  <text key="ender.console.output_write_failed">Ezin izan da komandoaren irteera idatzi.</text>
+</translations>

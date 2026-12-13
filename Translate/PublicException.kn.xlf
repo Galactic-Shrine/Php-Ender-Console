@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="kn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.console.command_failed" xml:space="preserve"><source>Command failed.</source><target>ಸೊಸೈಟಿ ಪ್ರಕ್ರಿಯೆ ನಡೆಯಿತು.</target></trans-unit>
+      <trans-unit id="ender.console.command_duplicate" xml:space="preserve"><source>A command with this name is already registered.</source><target>ಇದರಿಂದಾಗಿ ಈ ಚಿತ್ರದಲ್ಲಿ ಈ ಚಿತ್ರದಲ್ಲಿ ಈ ಚಿತ್ರವನ್ನು ಬಿಡುಗಡೆ ಮಾಡಲಾಗಿದೆ.</target></trans-unit>
+      <trans-unit id="ender.console.command_name_invalid" xml:space="preserve"><source>The command name is invalid.</source><target>‘ನಮ್ಮ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ‘ನಮ್ಮ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ ‘ನಮ್ಮ ಪತ್ರಿಕಾಗೋಷ್ಠಿಯಲ್ಲಿ’ ನಡೆಯಲಿದೆ.</target></trans-unit>
+      <trans-unit id="ender.console.option_invalid" xml:space="preserve"><source>A command option is invalid.</source><target>ಒಂದು command option ಆಗಿದೆ.</target></trans-unit>
+      <trans-unit id="ender.console.output_unavailable" xml:space="preserve"><source>The command output is unavailable.</source><target>command output ಆಗಿರುವುದಿಲ್ಲ.</target></trans-unit>
+      <trans-unit id="ender.console.output_write_failed" xml:space="preserve"><source>The command output could not be written.</source><target>ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರದಲ್ಲಿ ಒಂದು ವಾರ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

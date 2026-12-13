@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Команда ийгиликсиз болуп калды.",
+  "ender.console.command_duplicate": "Мындай аталыштагы буйрук буга чейин эле катталган.",
+  "ender.console.command_name_invalid": "Команданын аталышы жараксыз.",
+  "ender.console.option_invalid": "Команданын варианты жараксыз.",
+  "ender.console.output_unavailable": "Команданын чыгарылышы жеткиликтүү эмес.",
+  "ender.console.output_write_failed": "Команданын чыгарылышын жазуу мүмкүн эмес болчу."
+}

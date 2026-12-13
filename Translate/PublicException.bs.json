@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Zapovjedništvo je neuspelo.",
+  "ender.console.command_duplicate": "Zapovijed s ovim imenom već je registrirana.",
+  "ender.console.command_name_invalid": "Ime zapovijedi je nevažeće.",
+  "ender.console.option_invalid": "Opcija zapovijedi je nevažeća.",
+  "ender.console.output_unavailable": "Izlazak zapovesti nije dostupan.",
+  "ender.console.output_write_failed": "Izlazak zapovijedi nije mogao biti napisan."
+}

@@ -1,0 +1,3 @@
+ender.console.command_duplicate: "Налог са овим именом је већ регистрован."
+ender.console.command_name_invalid: "Назив команде је немогућ."
+ender.console.option_invalid: "Опција за команду је немогућа."

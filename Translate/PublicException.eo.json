@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "La komando malsukcesis.",
+  "ender.console.command_duplicate": "La komando kun tiu nomo jam estas registrita.",
+  "ender.console.command_name_invalid": "La komandnomo estas malvalida.",
+  "ender.console.option_invalid": "Komandelekto estas malvalida.",
+  "ender.console.output_unavailable": "La komanda produktaĵo estas neatingebla.",
+  "ender.console.output_write_failed": "La komanda produktaĵo ne povus esti skribita."
+}

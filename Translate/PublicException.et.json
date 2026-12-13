@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Komando ebaõnnestus.",
+  "ender.console.command_duplicate": "Selle nimega käsk on juba registreeritud.",
+  "ender.console.command_name_invalid": "Käsu nimi on vigane.",
+  "ender.console.option_invalid": "Käsuvõti on vigane.",
+  "ender.console.output_unavailable": "Käsu väljund ei ole saadaval.",
+  "ender.console.output_write_failed": "Käsu väljundi kirjutamine nurjus."
+}

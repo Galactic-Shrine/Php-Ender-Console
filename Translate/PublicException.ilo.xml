@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Agbiruk iti command.</text>
+  <text key="ender.console.command_duplicate">Agtawenak idi iti kadatayo a nomena.</text>
+  <text key="ender.console.command_name_invalid">Nalawag ti nagan ket Invalid.</text>
+  <text key="ender.console.option_invalid">Agtawenak idi iti inaramid iti opsiyon.</text>
+  <text key="ender.console.output_unavailable">Ti komando ket isu ket ti komando ket ti komando.</text>
+  <text key="ender.console.output_write_failed">Kitaen dagiti ladawan ti komando.</text>
+</translations>

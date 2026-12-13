@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="fa" datatype="plaintext" original="Exception">
+    <body>
+      <trans-unit id="ender.console.unknown_command" xml:space="preserve"><source>Unknown command: {name}</source><target>فرمان ناشناخته: {name}</target></trans-unit>
+      <trans-unit id="ender.console.command_failed" xml:space="preserve"><source>Command failed.</source><target>فرماندهی شکست خورد.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

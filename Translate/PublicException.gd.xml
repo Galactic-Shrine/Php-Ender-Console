@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Pàirt a tha faill.</text>
+  <text key="ender.console.command_duplicate">Tha e a dèanamh a tha e a dèanamh.</text>
+  <text key="ender.console.command_name_invalid">Tha e ann an comando an invalid.</text>
+  <text key="ender.console.option_invalid">Tha an opts an opts an invalid.</text>
+  <text key="ender.console.output_unavailable">Tha i a dèanamh command output.</text>
+  <text key="ender.console.output_write_failed">Tha i a dèanamh na h-a dèanamh na h-a dèanamh.</text>
+</translations>

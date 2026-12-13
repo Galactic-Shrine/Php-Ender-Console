@@ -1,0 +1,2 @@
+ender.console.unknown_command: "Nieznane polecenie: {name}"
+ender.console.command_failed: "Dowództwo nie powiodło się."

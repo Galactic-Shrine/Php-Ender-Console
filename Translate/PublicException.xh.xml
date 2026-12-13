@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Ukulungiswa.</text>
+  <text key="ender.console.command_duplicate">I-Command kunye ne-Name ye-Name ye-Name ye-Name ye-Name ye-Name.</text>
+  <text key="ender.console.command_name_invalid">I-Name ye-Command ye-Invalid.</text>
+  <text key="ender.console.option_invalid">I-Option ye-Command ye-Invalid ye-Ordle ye-Ordle ye-Ordle ye-Ordle ye-Ordle ye-Ordle ye-Ordle.</text>
+  <text key="ender.console.output_unavailable">I-Command output ayikwazi.</text>
+  <text key="ender.console.output_write_failed">I-komando ye-output ayikwazi kubandakanya.</text>
+</translations>

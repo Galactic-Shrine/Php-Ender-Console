@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Velení selhalo.</text>
+  <text key="ender.console.command_duplicate">Příkaz s tímto jménem je již registrován.</text>
+  <text key="ender.console.command_name_invalid">Název příkazu je neplatný.</text>
+  <text key="ender.console.option_invalid">Příkazová volba je neplatná.</text>
+  <text key="ender.console.output_unavailable">Příkazový výstup není k dispozici.</text>
+  <text key="ender.console.output_write_failed">Příkazový výstup nemohl být zapsán.</text>
+</translations>

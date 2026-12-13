@@ -1,0 +1,4 @@
+{
+  "ender.console.unknown_command": "Neznámý příkaz: {name}",
+  "ender.console.command_failed": "Velení selhalo."
+}

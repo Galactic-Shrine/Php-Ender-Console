@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Komando iku gagal.</text>
+  <text key="ender.console.command_duplicate">Pesan kanthi nama iki wis didaftarkan.</text>
+  <text key="ender.console.command_name_invalid">Nombongan pangendara iku tidak sah.</text>
+  <text key="ender.console.option_invalid">Opsi perintah iku tidak sah.</text>
+  <text key="ender.console.output_unavailable">Komando output iku tidak tersedia.</text>
+  <text key="ender.console.output_write_failed">Tembok pangkat iku ora bisa ditulis.</text>
+</translations>

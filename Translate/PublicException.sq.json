@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Komanda dështoi.",
+  "ender.console.command_duplicate": "Një komandë me këtë emër është regjistruar tashmë.",
+  "ender.console.command_name_invalid": "Emri i komandës është i pavlefshëm.",
+  "ender.console.option_invalid": "Një opsion komande është i pavlefshëm.",
+  "ender.console.output_unavailable": "Rezultati i komandës nuk është në dispozicion.",
+  "ender.console.output_write_failed": "Rezultati i komandës nuk mund të shkruhet."
+}

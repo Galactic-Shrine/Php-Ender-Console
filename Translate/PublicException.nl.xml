@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Commando mislukt.</text>
+  <text key="ender.console.command_duplicate">Een commando met deze naam is al geregistreerd.</text>
+  <text key="ender.console.command_name_invalid">De opdrachtnaam is ongeldig.</text>
+  <text key="ender.console.option_invalid">Een opdrachtoptie is ongeldig.</text>
+  <text key="ender.console.output_unavailable">Het commando uitvoer is niet beschikbaar.</text>
+  <text key="ender.console.output_write_failed">De uitvoer van het commando kon niet worden geschreven.</text>
+</translations>

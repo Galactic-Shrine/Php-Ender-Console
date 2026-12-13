@@ -1,0 +1,6 @@
+ender.console.command_failed: "Komanda neveiksmīga."
+ender.console.command_duplicate: "Komanda ar šo nosaukumu jau ir reģistrēta."
+ender.console.command_name_invalid: "Komandas nosaukums nav derīgs."
+ender.console.option_invalid: "Komandas opcija nav derīga."
+ender.console.output_unavailable: "Komandas izvade nav pieejama."
+ender.console.output_write_failed: "Neizdevās ierakstīt komandas izvadu."

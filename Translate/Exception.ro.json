@@ -1,0 +1,4 @@
+{
+  "ender.console.unknown_command": "Comandă necunoscută: {name}",
+  "ender.console.command_failed": "Comanda a eşuat."
+}

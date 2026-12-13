@@ -1,0 +1,6 @@
+ender.console.command_failed: "El comandante faló."
+ender.console.command_duplicate: "Un mandatu con esti nome ye ya rexistráu."
+ender.console.command_name_invalid: "El nome de la comanda ye invalida."
+ender.console.option_invalid: "Una opción de comando ye inadecuada."
+ender.console.output_unavailable: "La salida del comando nun ye disponible."
+ender.console.output_write_failed: "La salida del mandatu nun podía ser escrita."

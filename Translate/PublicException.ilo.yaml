@@ -1,0 +1,6 @@
+ender.console.command_failed: "Agbiruk iti command."
+ender.console.command_duplicate: "Agtawenak idi iti kadatayo a nomena."
+ender.console.command_name_invalid: "Nalawag ti nagan ket Invalid."
+ender.console.option_invalid: "Agtawenak idi iti inaramid iti opsiyon."
+ender.console.output_unavailable: "Ti komando ket isu ket ti komando ket ti komando."
+ender.console.output_write_failed: "Kitaen dagiti ladawan ti komando."

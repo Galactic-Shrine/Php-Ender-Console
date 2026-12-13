@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">命令执行失败。</text>
+  <text key="ender.console.command_duplicate">此名称的命令已经注册。</text>
+  <text key="ender.console.command_name_invalid">命令名称无效。</text>
+  <text key="ender.console.option_invalid">命令选项无效。</text>
+  <text key="ender.console.output_unavailable">命令输出不可用。</text>
+  <text key="ender.console.output_write_failed">无法写入命令输出。</text>
+</translations>

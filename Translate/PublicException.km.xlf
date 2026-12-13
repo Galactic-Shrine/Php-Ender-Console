@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="km" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.console.command_failed" xml:space="preserve"><source>Command failed.</source><target>ការគ្រប់គ្រង មិន មែន.</target></trans-unit>
+      <trans-unit id="ender.console.command_duplicate" xml:space="preserve"><source>A command with this name is already registered.</source><target>ប្រតិបត្តិការដែលមានប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រតិបត្តិការប្រ</target></trans-unit>
+      <trans-unit id="ender.console.command_name_invalid" xml:space="preserve"><source>The command name is invalid.</source><target>ប្រព័ន្ធ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ</target></trans-unit>
+      <trans-unit id="ender.console.option_invalid" xml:space="preserve"><source>A command option is invalid.</source><target>ប្រតិបត្តិការមួយគឺមិនមែនទេ។</target></trans-unit>
+      <trans-unit id="ender.console.output_unavailable" xml:space="preserve"><source>The command output is unavailable.</source><target>ការបញ្ជូនការបញ្ជូនមិនអាចរកបាន។</target></trans-unit>
+      <trans-unit id="ender.console.output_write_failed" xml:space="preserve"><source>The command output could not be written.</source><target>ការបញ្ជាការបញ្ជាមិនអាចត្រូវបានបញ្ជា។</target></trans-unit>
+    </body>
+  </file>
+</xliff>

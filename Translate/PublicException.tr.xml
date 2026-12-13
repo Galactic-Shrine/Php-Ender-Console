@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Komut başarısız oldu.</text>
+  <text key="ender.console.command_duplicate">Bu isim ile bir komut zaten kayıtlıdır.</text>
+  <text key="ender.console.command_name_invalid">Komut adı geçersizdir.</text>
+  <text key="ender.console.option_invalid">Bir komut seçeneği geçersizdir.</text>
+  <text key="ender.console.output_unavailable">komut çıkışı mevcut değildir.</text>
+  <text key="ender.console.output_write_failed">komut çıkışı yazılamaz.</text>
+</translations>

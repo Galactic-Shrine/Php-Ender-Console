@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Komissiyası başarısız oldu.</text>
+  <text key="ender.console.command_duplicate">Bu adı ilə komanda artıq qeydiyyatdan keçirilir.</text>
+  <text key="ender.console.command_name_invalid">komanda adı qeyd edir.</text>
+  <text key="ender.console.option_invalid">Bir komanda seçimi mövcuddur.</text>
+  <text key="ender.console.output_unavailable">komandanın çıxışları qeyd edilməz.</text>
+  <text key="ender.console.output_write_failed">komanda çıxış yazılı ola bilər.</text>
+</translations>

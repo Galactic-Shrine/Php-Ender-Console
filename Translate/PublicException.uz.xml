@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Komanda bo‘zadi.</text>
+  <text key="ender.console.command_duplicate">Bu isimli bir sipariq o‘zlar kaydedilir.</text>
+  <text key="ender.console.command_name_invalid">Komanda nimni valib.</text>
+  <text key="ender.console.option_invalid">Bir komando seçiyiz ni valib.</text>
+  <text key="ender.console.output_unavailable">Komanda bilan bilan bilan bilan bilan yok.</text>
+  <text key="ender.console.output_write_failed">Komanda bilan bilan bilan yazılmaydı.</text>
+</translations>

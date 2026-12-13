@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Ang mga komando nagpasok.</text>
+  <text key="ender.console.command_duplicate">Ang usa ka pangunahing pangunahing pangunahing pangunahing pangunahing pangunahing pangunahing pangunahing pangunahing.</text>
+  <text key="ender.console.command_name_invalid">Ang pangalan sa mga komando mao ang invalid.</text>
+  <text key="ender.console.option_invalid">Ang opsiyon sa mga komando mao ang invalid.</text>
+  <text key="ender.console.output_unavailable">Ang mga komando sa pag-usup sa pag-usup.</text>
+  <text key="ender.console.output_write_failed">Ang komando sa pag-usap sa pag-usap sa pag-usap sa pag-usap sa pag-usap.</text>
+</translations>

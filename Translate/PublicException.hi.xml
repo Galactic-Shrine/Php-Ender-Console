@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">कमान विफल रहा।</text>
+  <text key="ender.console.command_duplicate">इस नाम के साथ एक आदेश पहले से ही पंजीकृत है।</text>
+  <text key="ender.console.command_name_invalid">आदेश का नाम अमान्य है।</text>
+  <text key="ender.console.option_invalid">एक कमांड विकल्प अवैध है।</text>
+  <text key="ender.console.output_unavailable">कमांड आउटपुट अनुपलब्ध है।</text>
+  <text key="ender.console.output_write_failed">आदेश आउटपुट लिखा नहीं जा सकता है।</text>
+</translations>

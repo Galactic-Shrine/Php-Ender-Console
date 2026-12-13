@@ -1,0 +1,4 @@
+{
+  "ender.console.unknown_command": "Perintah tidak diketahui: {name}",
+  "ender.console.command_failed": "Perintah gagal."
+}

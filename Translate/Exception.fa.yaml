@@ -1,0 +1,2 @@
+ender.console.unknown_command: "فرمان ناشناخته: {name}"
+ender.console.command_failed: "فرماندهی شکست خورد."

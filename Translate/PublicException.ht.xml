@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Komanda te ka ale.</text>
+  <text key="ender.console.command_duplicate">Yon sipò ak sa a se deja enskri.</text>
+  <text key="ender.console.command_name_invalid">Nòm la nan sipò se invalid.</text>
+  <text key="ender.console.option_invalid">Yon opsyon sipò se inilè.</text>
+  <text key="ender.console.output_unavailable">Yon komandan pwodiksyon se pa disponib.</text>
+  <text key="ender.console.output_write_failed">Rezèvasyon komande pa ka ekri.</text>
+</translations>

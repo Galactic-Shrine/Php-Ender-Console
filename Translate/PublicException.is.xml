@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Leikurinn missaði.</text>
+  <text key="ender.console.command_duplicate">Orðið með þessu nafni er þegar skráður.</text>
+  <text key="ender.console.command_name_invalid">Námskeiðin er óþekkt.</text>
+  <text key="ender.console.option_invalid">Leikmyndin er óþægilegt.</text>
+  <text key="ender.console.output_unavailable">Komanda útgang er ekki til staðar.</text>
+  <text key="ender.console.output_write_failed">Orðið útgangur gæti ekki verið skrifað.</text>
+</translations>

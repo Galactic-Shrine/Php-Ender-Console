@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Komento epäonnistui.</text>
+  <text key="ender.console.command_duplicate">Tällä nimellä varustettu komento on jo rekisteröity.</text>
+  <text key="ender.console.command_name_invalid">Komentonimi on virheellinen.</text>
+  <text key="ender.console.option_invalid">Komentovalitsin on virheellinen.</text>
+  <text key="ender.console.output_unavailable">Komento ei ole käytettävissä.</text>
+  <text key="ender.console.output_write_failed">Komentotulosta ei voitu kirjoittaa.</text>
+</translations>

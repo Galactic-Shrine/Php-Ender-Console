@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">አቅርቦት አቅርቦት ይሰጣል.</text>
+  <text key="ender.console.command_duplicate">ይህ ምልክት ጋር አንድ ምልክት የተመሠረተ ነው.</text>
+  <text key="ender.console.command_name_invalid">የኮምፒውተር ምልክት አግኝቷል.</text>
+  <text key="ender.console.option_invalid">የኮምፒት 옵션 አግኝቷል.</text>
+  <text key="ender.console.output_unavailable">የኮምፒት ምርት ማግኘት አይችልም.</text>
+  <text key="ender.console.output_write_failed">የኮምፒውተር ማረፊያ ሊሆን ይችላል አይደለም.</text>
+</translations>

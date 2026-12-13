@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "N'ihi na mmanụ na-ekwu.",
+  "ender.console.command_duplicate": "N'ihi na a na-akpọ na nke a ime na-akpọ na-akpọ.",
+  "ender.console.command_name_invalid": "N'ihi na ọ bụrụ na ọ na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ.",
+  "ender.console.option_invalid": "Ọzọkwa, a command option bụ na-anọgide.",
+  "ender.console.output_unavailable": "The order output is unavailable.",
+  "ender.console.output_write_failed": "The output of command na-enye ike na-ekwu."
+}

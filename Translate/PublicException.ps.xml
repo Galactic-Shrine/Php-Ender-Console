@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">د کمانډ ناکام.</text>
+  <text key="ender.console.command_duplicate">د دې نامو سره یو کمان د ثبت دی.</text>
+  <text key="ender.console.command_name_invalid">د کمانډ نام نلري.</text>
+  <text key="ender.console.option_invalid">د کمانې د اختیارات نلري دي.</text>
+  <text key="ender.console.output_unavailable">د کمانې خوندي نه ده.</text>
+  <text key="ender.console.output_write_failed">د کمانې نښلونه کولای شي نلري.</text>
+</translations>

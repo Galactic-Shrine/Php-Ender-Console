@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">فرمانبرداري ناکام ٿي.</text>
+  <text key="ender.console.command_duplicate">ان نامن سان هڪ سفارش جي ثبت ڪرڻ جي ڪوشش ڪئي آهي.</text>
+  <text key="ender.console.command_name_invalid">اُميد جو نام نافذ آهي.</text>
+  <text key="ender.console.option_invalid">هڪ فرمان اختياري ناممکن آهي.</text>
+  <text key="ender.console.output_unavailable">هن لاءِ ڪو فرمان نه آهي.</text>
+  <text key="ender.console.output_write_failed">اُميد جو اُميد اُميد اُميد اُميد اُميد اُميد اُميد اُميد اُميد اُميد اُميد اُميد اُميد اُميد اُميد</text>
+</translations>

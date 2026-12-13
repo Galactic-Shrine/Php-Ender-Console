@@ -1,0 +1,2 @@
+ender.console.unknown_command: "Lệnh không rõ: {name}"
+ender.console.command_failed: "Lệnh thất bại."

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">コマンドの実行に失敗しました。</text>
+  <text key="ender.console.command_duplicate">この名前のコマンドは既に登録されています。</text>
+  <text key="ender.console.command_name_invalid">コマンド名は無効です。</text>
+  <text key="ender.console.option_invalid">コマンドオプションは無効です。</text>
+  <text key="ender.console.output_unavailable">コマンド出力は利用できません。</text>
+  <text key="ender.console.output_write_failed">コマンド出力は記述できません。</text>
+</translations>

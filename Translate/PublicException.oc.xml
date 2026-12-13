@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Lo comandament es fallut.</text>
+  <text key="ender.console.command_duplicate">Un comandament amb aqueste nom es ja registrat.</text>
+  <text key="ender.console.command_name_invalid">Lo nom de la comanda es invalid.</text>
+  <text key="ender.console.option_invalid">Una opcion de comandament es invalida.</text>
+  <text key="ender.console.output_unavailable">La sortida del comandament es pas disponible.</text>
+  <text key="ender.console.output_write_failed">La partida de la comanda se pòt pas escriure.</text>
+</translations>

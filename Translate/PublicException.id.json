@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Perintah gagal.",
+  "ender.console.command_duplicate": "Perintah dengan nama ini sudah terdaftar.",
+  "ender.console.command_name_invalid": "Nama perintah tidak valid.",
+  "ender.console.option_invalid": "Sebuah opsi perintah tidak valid.",
+  "ender.console.output_unavailable": "Keluaran perintah tidak tersedia.",
+  "ender.console.output_write_failed": "Keluaran perintah tidak dapat ditulis."
+}

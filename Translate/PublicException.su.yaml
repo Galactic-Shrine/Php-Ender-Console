@@ -1,0 +1,6 @@
+ender.console.command_failed: "Panglima ieu gagal."
+ender.console.command_duplicate: "A order kalawan nama ieu geus didaftarkan."
+ender.console.command_name_invalid: "Nombor pangkalan teu sah."
+ender.console.option_invalid: "Pilihan komando teu sah."
+ender.console.output_unavailable: "Komando output teu tersedia."
+ender.console.output_write_failed: "Ieu mah teu bisa ditulis."

@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Команди не вдалося.",
+  "ender.console.command_duplicate": "Команда з цією назвою вже зареєстрована.",
+  "ender.console.command_name_invalid": "Назва команди недійсна.",
+  "ender.console.option_invalid": "Параметри команди недійсні.",
+  "ender.console.output_unavailable": "Командний вихід є недоступним.",
+  "ender.console.output_write_failed": "Командний вихід не може бути написаний."
+}

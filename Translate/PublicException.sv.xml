@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Kommandot misslyckades.</text>
+  <text key="ender.console.command_duplicate">Ett kommando med detta namn är redan registrerat.</text>
+  <text key="ender.console.command_name_invalid">kommandonamnet är ogiltigt.</text>
+  <text key="ender.console.option_invalid">Ett kommandoalternativ är ogiltigt.</text>
+  <text key="ender.console.output_unavailable">Kommandoutgången är inte tillgänglig.</text>
+  <text key="ender.console.output_write_failed">Kommandoutgången kunde inte skrivas.</text>
+</translations>

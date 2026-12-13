@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Komanda dështoi.</text>
+  <text key="ender.console.command_duplicate">Një komandë me këtë emër është regjistruar tashmë.</text>
+  <text key="ender.console.command_name_invalid">Emri i komandës është i pavlefshëm.</text>
+  <text key="ender.console.option_invalid">Një opsion komande është i pavlefshëm.</text>
+  <text key="ender.console.output_unavailable">Rezultati i komandës nuk është në dispozicion.</text>
+  <text key="ender.console.output_write_failed">Rezultati i komandës nuk mund të shkruhet.</text>
+</translations>

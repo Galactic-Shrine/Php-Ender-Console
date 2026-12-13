@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.unknown_command">不明なコマンド: {name}</text>
+  <text key="ender.console.command_failed">コマンドの実行に失敗しました。</text>
+</translations>

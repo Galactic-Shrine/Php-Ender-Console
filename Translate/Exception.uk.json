@@ -1,0 +1,4 @@
+{
+  "ender.console.unknown_command": "Невідома команда: {name}",
+  "ender.console.command_failed": "Команди не вдалося."
+}

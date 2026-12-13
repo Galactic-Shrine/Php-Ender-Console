@@ -1,0 +1,4 @@
+{
+  "ender.console.unknown_command": "Comando sconosciuto: {name}",
+  "ender.console.command_failed": "Il comando non è riuscito."
+}

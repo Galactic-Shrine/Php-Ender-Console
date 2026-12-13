@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="sr" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.console.command_duplicate" xml:space="preserve"><source>A command with this name is already registered.</source><target>Налог са овим именом је већ регистрован.</target></trans-unit>
+      <trans-unit id="ender.console.command_name_invalid" xml:space="preserve"><source>The command name is invalid.</source><target>Назив команде је немогућ.</target></trans-unit>
+      <trans-unit id="ender.console.option_invalid" xml:space="preserve"><source>A command option is invalid.</source><target>Опција за команду је немогућа.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

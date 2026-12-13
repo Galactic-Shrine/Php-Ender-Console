@@ -1,0 +1,6 @@
+ender.console.command_failed: "Perintah gagal."
+ender.console.command_duplicate: "Perintah command dengan nama ini sudah didaftarkan."
+ender.console.command_name_invalid: "Nama perintah tidak sah."
+ender.console.option_invalid: "Pilihan perintah tidak sah."
+ender.console.output_unavailable: "Perintah output tidak tersedia."
+ender.console.output_write_failed: "Perintah output tidak dapat ditulis."

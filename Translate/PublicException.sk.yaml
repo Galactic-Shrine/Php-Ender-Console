@@ -1,0 +1,6 @@
+ender.console.command_failed: "Príkaz zlyhal."
+ender.console.command_duplicate: "Príkaz s týmto menom je už registrovaný."
+ender.console.command_name_invalid: "Meno príkazu je neplatné."
+ender.console.option_invalid: "Voľba príkazu je neplatná."
+ender.console.output_unavailable: "Výstup príkazu je nedostupný."
+ender.console.output_write_failed: "Výstup príkazu nemohol byť napísaný."

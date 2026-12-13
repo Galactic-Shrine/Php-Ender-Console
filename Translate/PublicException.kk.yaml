@@ -1,0 +1,6 @@
+ender.console.command_failed: "Команды негiлi."
+ender.console.command_duplicate: "Қазіргі таңда бүкіл әлемнің бір-бірінің бір-бірімен танымал."
+ender.console.command_name_invalid: "Қазіргі уақытта команданың қағидалар негiлiлi."
+ender.console.option_invalid: "Қазіргі уақытта командалық опциясы негiлiк."
+ender.console.output_unavailable: "Есімдік командасы қанақтар жоқ."
+ender.console.output_write_failed: "Есімдіктің командасы қабығы не айтылады."

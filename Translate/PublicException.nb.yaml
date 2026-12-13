@@ -1,0 +1,6 @@
+ender.console.command_failed: "Kommando mislyktes."
+ender.console.command_duplicate: "En kommando med dette navnet er allerede registrert."
+ender.console.command_name_invalid: "Kommandonavnet er ugyldig."
+ender.console.option_invalid: "Et kommandoalternativ er ugyldig."
+ender.console.output_unavailable: "Kommandoutgangen er ikke tilgjengelig."
+ender.console.output_write_failed: "Kommandoutgangen kunne ikke skrives."

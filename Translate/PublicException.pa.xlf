@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pa" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.console.command_failed" xml:space="preserve"><source>Command failed.</source><target>ਕਾਪੀਰਾਈਟ ਨਹੀ</target></trans-unit>
+      <trans-unit id="ender.console.command_duplicate" xml:space="preserve"><source>A command with this name is already registered.</source><target>ਇਸ ਦਾ ਨਾਮ ਦੇ ਨਾਲ ਇੱਕ ਕੰਟਰੋਲ ਹੈ, ਜੋ ਕਿ ਇਸ ਨੂੰ ਰਜਿਸਟਮ ਕੀਤਾ ਗਿਆ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.console.command_name_invalid" xml:space="preserve"><source>The command name is invalid.</source><target>ਕਾਪੀਰਾਈਟ ਨੰਬਰ ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.console.option_invalid" xml:space="preserve"><source>A command option is invalid.</source><target>ਇੱਕ ਕੰਟਰੋਲ Option ਨਹੀ ਹੈ.</target></trans-unit>
+      <trans-unit id="ender.console.output_unavailable" xml:space="preserve"><source>The command output is unavailable.</source><target>ਕੰਟਰੋਲ ਆਟੋਮੈਟਿਕ ਆਟੋਮੈਟਿਕ ਆਟੋਮੈਟਿਕ ਆਟੋਮੈਟਿਕ</target></trans-unit>
+      <trans-unit id="ender.console.output_write_failed" xml:space="preserve"><source>The command output could not be written.</source><target>ਕਾਪੀਰਾਈਟ ਨੂੰ ਕਾਪੀਰਾਈਟ ਨੂੰ ਕਾਪੀਰਾਈਟ ਨੂੰ ਕਾਪੀਰਾਈਟ ਨੂੰ ਕਾਪੀਰਾਈਟ ਨੂੰ ਕਾਪੀਰਾਈਟ ਨੂੰ ਕਾਪੀਰਾਈਟ ਨੂੰ ਕਾਪੀਰਾਈਟ</target></trans-unit>
+    </body>
+  </file>
+</xliff>

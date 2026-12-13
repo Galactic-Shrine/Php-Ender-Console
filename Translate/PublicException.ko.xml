@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">명령 실행에 실패했습니다.</text>
+  <text key="ender.console.command_duplicate">이 이름의 명령은 이미 등록되어 있습니다.</text>
+  <text key="ender.console.command_name_invalid">명령명은 유효하지 않습니다.</text>
+  <text key="ender.console.option_invalid">명령 옵션은 유효하지 않습니다.</text>
+  <text key="ender.console.output_unavailable">명령 출력은 사용할 수 없습니다.</text>
+  <text key="ender.console.output_write_failed">명령 출력은 작성할 수 없습니다.</text>
+</translations>

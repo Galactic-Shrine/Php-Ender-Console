@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Η εντολή απέτυχε.",
+  "ender.console.command_duplicate": "Μια εντολή με αυτό το όνομα είναι ήδη καταχωρημένη.",
+  "ender.console.command_name_invalid": "Το όνομα εντολής δεν είναι έγκυρο.",
+  "ender.console.option_invalid": "Μια επιλογή εντολής είναι άκυρη.",
+  "ender.console.output_unavailable": "Η έξοδος της εντολής δεν είναι διαθέσιμη.",
+  "ender.console.output_write_failed": "Η έξοδος της εντολής δεν μπορεί να γραφτεί."
+}

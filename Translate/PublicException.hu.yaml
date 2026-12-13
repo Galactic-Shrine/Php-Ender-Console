@@ -1,0 +1,6 @@
+ender.console.command_failed: "A parancs sikertelen."
+ender.console.command_duplicate: "Egy ilyen nevű parancs már regisztrálva van."
+ender.console.command_name_invalid: "A parancs neve érvénytelen."
+ender.console.option_invalid: "A parancs opció érvénytelen."
+ender.console.output_unavailable: "A parancs kimenete nem elérhető."
+ender.console.output_write_failed: "A parancs kimenetét nem sikerült megírni."

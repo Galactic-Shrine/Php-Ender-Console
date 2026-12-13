@@ -1,0 +1,6 @@
+ender.console.command_failed: "De kommando hat fûn."
+ender.console.command_duplicate: "In bestelling mei dit namme is al registrearre."
+ender.console.command_name_invalid: "De kommandoar is ynleefd."
+ender.console.option_invalid: "De optie is in nije optie."
+ender.console.output_unavailable: "De komando's útgang is noch oanbod."
+ender.console.output_write_failed: "De kommando's útstjoering waard no skriuwe."

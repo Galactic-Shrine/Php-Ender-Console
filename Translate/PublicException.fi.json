@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Komento epäonnistui.",
+  "ender.console.command_duplicate": "Tällä nimellä varustettu komento on jo rekisteröity.",
+  "ender.console.command_name_invalid": "Komentonimi on virheellinen.",
+  "ender.console.option_invalid": "Komentovalitsin on virheellinen.",
+  "ender.console.output_unavailable": "Komento ei ole käytettävissä.",
+  "ender.console.output_write_failed": "Komentotulosta ei voitu kirjoittaa."
+}

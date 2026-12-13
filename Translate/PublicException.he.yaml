@@ -1,0 +1,6 @@
+ender.console.command_failed: "הפקודה נכשלה."
+ender.console.command_duplicate: "פקודה עם השם הזה כבר רשומה."
+ender.console.command_name_invalid: "שם הפיקוד הוא לא חוקי."
+ender.console.option_invalid: "אפשרות פקודה היא לא חוקית."
+ender.console.output_unavailable: "תפוקת הפקודה אינה זמינה."
+ender.console.output_write_failed: "לא ניתן היה לכתוב את הפלט."

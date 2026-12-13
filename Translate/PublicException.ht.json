@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Komanda te ka ale.",
+  "ender.console.command_duplicate": "Yon sipò ak sa a se deja enskri.",
+  "ender.console.command_name_invalid": "Nòm la nan sipò se invalid.",
+  "ender.console.option_invalid": "Yon opsyon sipò se inilè.",
+  "ender.console.output_unavailable": "Yon komandan pwodiksyon se pa disponib.",
+  "ender.console.output_write_failed": "Rezèvasyon komande pa ka ekri."
+}

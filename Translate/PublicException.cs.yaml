@@ -1,0 +1,6 @@
+ender.console.command_failed: "Velení selhalo."
+ender.console.command_duplicate: "Příkaz s tímto jménem je již registrován."
+ender.console.command_name_invalid: "Název příkazu je neplatný."
+ender.console.option_invalid: "Příkazová volba je neplatná."
+ender.console.output_unavailable: "Příkazový výstup není k dispozici."
+ender.console.output_write_failed: "Příkazový výstup nemohl být zapsán."

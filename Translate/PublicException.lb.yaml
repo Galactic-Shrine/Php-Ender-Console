@@ -1,0 +1,6 @@
+ender.console.command_failed: "Den Kommandat féiert."
+ender.console.command_duplicate: "Et gëtt eng Bestellung mat dësem Numm registriert."
+ender.console.command_name_invalid: "De Command Name ass invalid."
+ender.console.option_invalid: "D'Optioun ass invalid."
+ender.console.output_unavailable: "De Command-Ausgang ass net verfügbar."
+ender.console.output_write_failed: "De Command-Ausgang kann net geschriwwen ginn."

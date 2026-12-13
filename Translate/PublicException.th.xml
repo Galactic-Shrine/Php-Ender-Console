@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">คําสั่งล้มเหลว</text>
+  <text key="ender.console.command_duplicate">คําสั่งที่มีชื่อนี้ถูกลงทะเบียนไว้แล้ว</text>
+  <text key="ender.console.command_name_invalid">ชื่อคําสั่งไม่ถูกต้อง</text>
+  <text key="ender.console.option_invalid">ตัวเลือกของคําสั่งไม่ถูกต้อง</text>
+  <text key="ender.console.output_unavailable">ไม่สามารถส่งคําสั่งไปยังเครื่องได้</text>
+  <text key="ender.console.output_write_failed">ไม่สามารถเขียนคําสั่งออกได้</text>
+</translations>

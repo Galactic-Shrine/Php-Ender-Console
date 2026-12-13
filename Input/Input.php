@@ -9,6 +9,8 @@
  */
 namespace GalacticShrine\Ender\Console\Input;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
+
 /** 
  * Minimal CLI parser: options, short flags, positional args and -- delimiter.
  * 
@@ -41,7 +43,10 @@ final readonly class Input {
 
                 if (!preg_match('/\A[a-zA-Z][a-zA-Z0-9-]*\z/D', $Name)) {
 
-                    throw new \InvalidArgumentException('Invalid console option.');
+                    throw ExceptionMessages::Attach(
+                        new \InvalidArgumentException('Invalid console option.'),
+                        'ender.console.option_invalid',
+                    );
                 }
 
                 $Options[$Name] = $Value;

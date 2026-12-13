@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Команды не справіліся.</text>
+  <text key="ender.console.command_duplicate">Заказ з гэтай назвай ўжо зарэгістраваны.</text>
+  <text key="ender.console.command_name_invalid">Назва паказа невядома.</text>
+  <text key="ender.console.option_invalid">Адсутнасць параўнання невядома.</text>
+  <text key="ender.console.output_unavailable">Заказныя вынікі не даступныя.</text>
+  <text key="ender.console.output_write_failed">Заказ не можа быць напісаны.</text>
+</translations>

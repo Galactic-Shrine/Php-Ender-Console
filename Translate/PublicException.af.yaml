@@ -1,0 +1,6 @@
+ender.console.command_failed: "Kommandie misluk."
+ender.console.command_duplicate: "'N bevel met hierdie naam is reeds geregistreer."
+ender.console.command_name_invalid: "Die naam van die bevel is vals."
+ender.console.option_invalid: "'N Command-opsie is onvoldoende."
+ender.console.output_unavailable: "Die beveluitgang is nie beskikbaar nie."
+ender.console.output_write_failed: "Die beveluitgang kan nie geskryf word nie."

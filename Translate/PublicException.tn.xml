@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">O nama</text>
+  <text key="ender.console.command_duplicate">O nama go ya go ya go.</text>
+  <text key="ender.console.command_name_invalid">O nama ya komando, le nama ya komando.</text>
+  <text key="ender.console.option_invalid">O nama</text>
+  <text key="ender.console.output_unavailable">O nama</text>
+  <text key="ender.console.output_write_failed">O nama mo mo mo mo mo mo mo.</text>
+</translations>

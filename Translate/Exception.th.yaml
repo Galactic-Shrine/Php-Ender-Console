@@ -1,0 +1,2 @@
+ender.console.unknown_command: "คําสั่งที่ไม่รู้จัก: {name}"
+ender.console.command_failed: "คําสั่งล้มเหลว"

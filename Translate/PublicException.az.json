@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Komissiyası başarısız oldu.",
+  "ender.console.command_duplicate": "Bu adı ilə komanda artıq qeydiyyatdan keçirilir.",
+  "ender.console.command_name_invalid": "komanda adı qeyd edir.",
+  "ender.console.option_invalid": "Bir komanda seçimi mövcuddur.",
+  "ender.console.output_unavailable": "komandanın çıxışları qeyd edilməz.",
+  "ender.console.output_write_failed": "komanda çıxış yazılı ola bilər."
+}

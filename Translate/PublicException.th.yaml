@@ -1,0 +1,6 @@
+ender.console.command_failed: "คําสั่งล้มเหลว"
+ender.console.command_duplicate: "คําสั่งที่มีชื่อนี้ถูกลงทะเบียนไว้แล้ว"
+ender.console.command_name_invalid: "ชื่อคําสั่งไม่ถูกต้อง"
+ender.console.option_invalid: "ตัวเลือกของคําสั่งไม่ถูกต้อง"
+ender.console.output_unavailable: "ไม่สามารถส่งคําสั่งไปยังเครื่องได้"
+ender.console.output_write_failed: "ไม่สามารถเขียนคําสั่งออกได้"

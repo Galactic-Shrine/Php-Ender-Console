@@ -1,0 +1,6 @@
+ender.console.command_failed: "Командууд харах."
+ender.console.command_duplicate: "Энэ нэртэй орд нь одоо бүртгэгдсэн байна."
+ender.console.command_name_invalid: "Эдүүлбэр: Команд нэр Нэгдсэн байна."
+ender.console.option_invalid: "Орчин сонголт ямар ч юм."
+ender.console.output_unavailable: "Эдүүлбэр нь орчим нь үнэгүй байдаг."
+ender.console.output_write_failed: "Эдүүлбэр нь орчим дээр бичсэн байж болох юм."

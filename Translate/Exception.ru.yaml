@@ -1,0 +1,2 @@
+ender.console.unknown_command: "Неизвестная команда: {name}"
+ender.console.command_failed: "Командование провалилось."

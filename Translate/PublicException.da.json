@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Kommandoen mislykkedes.",
+  "ender.console.command_duplicate": "En kommando med dette navn er allerede registreret.",
+  "ender.console.command_name_invalid": "Kommandonavnet er ugyldigt.",
+  "ender.console.option_invalid": "En kommando- indstilling er ugyldig.",
+  "ender.console.output_unavailable": "Kommandouddata er ikke tilgængelig.",
+  "ender.console.output_write_failed": "Kommandouddata kunne ikke skrives."
+}

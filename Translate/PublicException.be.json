@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Команды не справіліся.",
+  "ender.console.command_duplicate": "Заказ з гэтай назвай ўжо зарэгістраваны.",
+  "ender.console.command_name_invalid": "Назва паказа невядома.",
+  "ender.console.option_invalid": "Адсутнасць параўнання невядома.",
+  "ender.console.output_unavailable": "Заказныя вынікі не даступныя.",
+  "ender.console.output_write_failed": "Заказ не можа быць напісаны."
+}

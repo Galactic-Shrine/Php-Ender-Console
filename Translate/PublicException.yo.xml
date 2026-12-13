@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Iṣakoso ti o ba.</text>
+  <text key="ender.console.command_duplicate">A ti o wa ni akọkọ pẹlu yi ninu awọn aṣayan ti wa ni akọkọ.</text>
+  <text key="ender.console.command_name_invalid">Iṣakoso ti awọn iṣakoso ni iṣakoso.</text>
+  <text key="ender.console.option_invalid">Iṣakoso ti o wa ni iṣakoso.</text>
+  <text key="ender.console.output_unavailable">Iṣakoso iṣakoso ti awọn iṣakoso ti wa ni iṣakoso.</text>
+  <text key="ender.console.output_write_failed">Iṣakoso iṣakoso ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba ti o ba.</text>
+</translations>

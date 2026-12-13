@@ -1,0 +1,6 @@
+ender.console.command_failed: "Umthamo inguqulo."
+ender.console.command_duplicate: "I-Command nge-Name ye-Name ye-Name ye-Name ye-Name ye-Name."
+ender.console.command_name_invalid: "I-Name isikhwama isikhwama."
+ender.console.option_invalid: "I-Option ye-Command ye-Invalid ye-Invalid ye-Invalid ye-Invalid ye-Invalid."
+ender.console.output_unavailable: "I-command output ayikwazi."
+ender.console.output_write_failed: "I-command output ayikwazi kubasebenzisi."

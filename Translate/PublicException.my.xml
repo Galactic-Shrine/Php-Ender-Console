@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">အဆိုပါမေရိကန်မေရိကန်မေရိကန်</text>
+  <text key="ender.console.command_duplicate">အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ</text>
+  <text key="ender.console.command_name_invalid">အဆိုပါ Command Name ကို invalid ဖြစ်ပါသည်.</text>
+  <text key="ender.console.option_invalid">အဆိုပါ Command option ကို invalid ဖြစ်ပါသည်.</text>
+  <text key="ender.console.output_unavailable">အဆိုပါ Command Output ကိုရရှိနိုင်မဟုတ်။</text>
+  <text key="ender.console.output_write_failed">အဆိုပါ Command Output ကိုအမှတ်တံဆိပ်မရှိပါတယ်.</text>
+</translations>

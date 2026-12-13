@@ -1,0 +1,2 @@
+ender.console.unknown_command: "Άγνωστη εντολή: {name}"
+ender.console.command_failed: "Η εντολή απέτυχε."

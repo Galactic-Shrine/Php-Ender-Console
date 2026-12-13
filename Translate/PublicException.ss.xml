@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Imikhiqizo Letihlobene</text>
+  <text key="ender.console.command_duplicate">Kuhlolwe kulungile nge-FSU.</text>
+  <text key="ender.console.command_name_invalid">Imikhiqizo Letihlobene</text>
+  <text key="ender.console.option_invalid">Imikhiqizo Letihlobene</text>
+  <text key="ender.console.output_unavailable">Imikhiqizo Letihlobene.</text>
+  <text key="ender.console.output_write_failed">Ukulinganiswa kwe-Command output ayikeza ku-akhawunti.</text>
+</translations>

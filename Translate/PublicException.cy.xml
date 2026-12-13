@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Ymchwiliad yn defnydd.</text>
+  <text key="ender.console.command_duplicate">Mae&#x27;r cwsmeriaid gyda&#x27;r cwsmeriaid yn cael eu registri.</text>
+  <text key="ender.console.command_name_invalid">Mae&#x27;r nom i&#x27;r cwsmeriaid yn defnydd.</text>
+  <text key="ender.console.option_invalid">Mae&#x27;r cwsmeriaid yn cael ei ddefnyddio yn y cwsmeriaid.</text>
+  <text key="ender.console.output_unavailable">Mae&#x27;r ffeil o&#x27;r ffeil yn cael ei ddefnyddio.</text>
+  <text key="ender.console.output_write_failed">Mae&#x27;r ffeil o&#x27;r ffeil yn cael ei cael ei ffeil yn cael ei ffeil.</text>
+</translations>

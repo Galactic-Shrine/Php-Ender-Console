@@ -1,0 +1,4 @@
+{
+  "ender.console.unknown_command": "Neznan ukaz: {name}",
+  "ender.console.command_failed": "Ukaz ni uspel."
+}

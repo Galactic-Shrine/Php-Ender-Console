@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Komando fao.</text>
+  <text key="ender.console.command_duplicate">a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a</text>
+  <text key="ender.console.command_name_invalid">Somi, Somi, Somi, Somi, Somi, Somi</text>
+  <text key="ender.console.option_invalid">Komande options is invalid.</text>
+  <text key="ender.console.output_unavailable">Komande output ko.</text>
+  <text key="ender.console.output_write_failed">Komande output no sa so.</text>
+</translations>

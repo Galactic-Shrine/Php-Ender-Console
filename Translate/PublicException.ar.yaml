@@ -1,0 +1,6 @@
+ender.console.command_failed: "فشل تنفيذ الأمر."
+ender.console.command_duplicate: "القيادة بهذا الاسم مسجلة بالفعل"
+ender.console.command_name_invalid: "اسم القيادة باطل"
+ender.console.option_invalid: "خيار القيادة غير صحيح"
+ender.console.output_unavailable: "ولا يمكن الوصول إلى ناتج القيادة."
+ender.console.output_write_failed: "ولا يمكن كتابة ناتج القيادة."

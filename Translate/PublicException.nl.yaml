@@ -1,0 +1,6 @@
+ender.console.command_failed: "Commando mislukt."
+ender.console.command_duplicate: "Een commando met deze naam is al geregistreerd."
+ender.console.command_name_invalid: "De opdrachtnaam is ongeldig."
+ender.console.option_invalid: "Een opdrachtoptie is ongeldig."
+ender.console.output_unavailable: "Het commando uitvoer is niet beschikbaar."
+ender.console.output_write_failed: "De uitvoer van het commando kon niet worden geschreven."

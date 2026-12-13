@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">L&#x27; ordre ha fallat.</text>
+  <text key="ender.console.command_duplicate">Ja hi ha una ordre amb aquest nom registrat.</text>
+  <text key="ender.console.command_name_invalid">El nom de l&#x27; ordre no és vàlid.</text>
+  <text key="ender.console.option_invalid">Una opció d&#x27; ordre no és vàlida.</text>
+  <text key="ender.console.output_unavailable">La sortida de l&#x27; ordre no està disponible.</text>
+  <text key="ender.console.output_write_failed">No s&#x27; ha pogut escriure la sortida de l&#x27; ordre.</text>
+</translations>

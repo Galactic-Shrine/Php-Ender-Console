@@ -1,0 +1,2 @@
+ender.console.unknown_command: "未知命令：{name}"
+ender.console.command_failed: "命令执行失败。"

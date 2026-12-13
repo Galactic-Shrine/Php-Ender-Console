@@ -1,0 +1,4 @@
+{
+  "ender.console.unknown_command": "Ukjend kommando: {name}",
+  "ender.console.command_failed": "Kommando mislyktes."
+}

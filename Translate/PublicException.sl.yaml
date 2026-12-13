@@ -1,0 +1,6 @@
+ender.console.command_failed: "Ukaz ni uspel."
+ender.console.command_duplicate: "Ukaz s tem imenom je že registriran."
+ender.console.command_name_invalid: "Ime ukaza je neveljavno."
+ender.console.option_invalid: "Možnost ukaza je neveljavna."
+ender.console.output_unavailable: "Izhod ukaza ni na voljo."
+ender.console.output_write_failed: "Izhod ukaza ni mogel biti zapisan."

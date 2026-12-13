@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "فرماندهی شکست خورد.",
+  "ender.console.command_duplicate": "یک فرمان با این نام در حال حاضر ثبت شده است.",
+  "ender.console.command_name_invalid": "نام فرمان بی اعتبار است.",
+  "ender.console.option_invalid": "یک گزینه فرمان بی اعتبار است.",
+  "ender.console.output_unavailable": "خروجی فرمان در دسترس نیست.",
+  "ender.console.output_write_failed": "خروجی فرمان را نمی توان نوشت."
+}

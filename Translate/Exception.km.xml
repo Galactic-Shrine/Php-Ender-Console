@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.unknown_command">ប្រតិបត្តិការអតិថិជន: {name}</text>
+  <text key="ender.console.command_failed">ការគ្រប់គ្រង មិន មែន.</text>
+</translations>

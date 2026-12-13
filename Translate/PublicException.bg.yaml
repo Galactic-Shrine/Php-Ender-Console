@@ -1,0 +1,6 @@
+ender.console.command_failed: "Командата се провали."
+ender.console.command_duplicate: "Команда с това име вече е регистрирана."
+ender.console.command_name_invalid: "Командното име е невалидно."
+ender.console.option_invalid: "Командният вариант е невалиден."
+ender.console.output_unavailable: "Командният изход е недостъпен."
+ender.console.output_write_failed: "Командният изход не може да бъде записан."

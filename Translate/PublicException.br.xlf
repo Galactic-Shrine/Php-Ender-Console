@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="br" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.console.command_failed" xml:space="preserve"><source>Command failed.</source><target>Comandant e ga e ga.</target></trans-unit>
+      <trans-unit id="ender.console.command_duplicate" xml:space="preserve"><source>A command with this name is already registered.</source><target>Un comando ar e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name an e-Name.</target></trans-unit>
+      <trans-unit id="ender.console.command_name_invalid" xml:space="preserve"><source>The command name is invalid.</source><target>D&#x27;aul e&#x27;l nom e&#x27;l nom e&#x27;l nom e&#x27;l nom e&#x27;l nom e&#x27;l nom</target></trans-unit>
+      <trans-unit id="ender.console.option_invalid" xml:space="preserve"><source>A command option is invalid.</source><target>Un comando option e e non.</target></trans-unit>
+      <trans-unit id="ender.console.output_unavailable" xml:space="preserve"><source>The command output is unavailable.</source><target>Sa&#x27; e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</target></trans-unit>
+      <trans-unit id="ender.console.output_write_failed" xml:space="preserve"><source>The command output could not be written.</source><target>Dean de comando se poet e non poet.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

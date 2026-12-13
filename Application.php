@@ -14,6 +14,7 @@ use GalacticShrine\Ender\Console\Command\InputCommandInterface;
 use GalacticShrine\Ender\Console\Input\Input;
 use GalacticShrine\Ender\Console\Output\OutputInterface;
 use GalacticShrine\Translation\Contracts\TranslatorInterface;
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Translation\Contracts\TranslatableMessage;
 use Throwable;
 
@@ -33,11 +34,17 @@ final class Application {
 
         if (!preg_match('/\A[a-z][a-z0-9_-]*(?::[a-z][a-z0-9_-]*)*\z/D', $Name)) {
 
-            throw new \InvalidArgumentException('Invalid command name.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Invalid command name.'),
+                'ender.console.command_name_invalid',
+            );
         }
 
         if (isset($this->Commands[$Name])) {
-            throw new \InvalidArgumentException('Duplicate command: ' . $Name);
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Duplicate command: ' . $Name),
+                'ender.console.command_duplicate',
+            );
         }
 
         $this->Commands[$Name] = $Command;
@@ -103,7 +110,10 @@ final class Application {
                 ($this->ErrorLogger)($Error);
             }
 
-            $Output->Writeln($this->Text('ender.console.command_failed', 'Command failed.'), true);
+            $Message = ExceptionMessages::Find($Error)
+                ?? new TranslatableMessage('ender.console.command_failed', [], 'Command failed.', 'console');
+            $Text = ExceptionMessages::Render($Message, $this->Translator, $this->Locale);
+            $Output->Writeln($Text, true);
             
             return 1;
         }

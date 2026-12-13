@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Komando ya awali.</text>
+  <text key="ender.console.command_duplicate">A a a b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b b</text>
+  <text key="ender.console.command_name_invalid">Inyama ya komando.</text>
+  <text key="ender.console.option_invalid">Umnini umnini umnini umnini umnini umnini umnini umnini umnini</text>
+  <text key="ender.console.output_unavailable">Komando ya komando ya komando.</text>
+  <text key="ender.console.output_write_failed">Komando ya komando ya komando ya komando ya komando.</text>
+</translations>

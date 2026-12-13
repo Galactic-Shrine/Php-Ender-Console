@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ig" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.console.command_failed" xml:space="preserve"><source>Command failed.</source><target>N&#x27;ihi na mmanụ na-ekwu.</target></trans-unit>
+      <trans-unit id="ender.console.command_duplicate" xml:space="preserve"><source>A command with this name is already registered.</source><target>N&#x27;ihi na a na-akpọ na nke a ime na-akpọ na-akpọ.</target></trans-unit>
+      <trans-unit id="ender.console.command_name_invalid" xml:space="preserve"><source>The command name is invalid.</source><target>N&#x27;ihi na ọ bụrụ na ọ na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ.</target></trans-unit>
+      <trans-unit id="ender.console.option_invalid" xml:space="preserve"><source>A command option is invalid.</source><target>Ọzọkwa, a command option bụ na-anọgide.</target></trans-unit>
+      <trans-unit id="ender.console.output_unavailable" xml:space="preserve"><source>The command output is unavailable.</source><target>The order output is unavailable.</target></trans-unit>
+      <trans-unit id="ender.console.output_write_failed" xml:space="preserve"><source>The command output could not be written.</source><target>The output of command na-enye ike na-ekwu.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

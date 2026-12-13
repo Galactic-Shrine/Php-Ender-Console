@@ -1,0 +1,2 @@
+ender.console.unknown_command: "Белгисиз команда: {name}"
+ender.console.command_failed: "Команда ийгиликсиз болуп калды."

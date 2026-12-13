@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Qalabka waa ka mid ah.</text>
+  <text key="ender.console.command_duplicate">Waxaan ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+  <text key="ender.console.command_name_invalid">Maqaalka ah oo ku saabsan la ku saabsan la ku saabsan la ku saabsan la ku saabsan.</text>
+  <text key="ender.console.option_invalid">Waayo oo ku saabsan oo ku saabsan oo ku saabsan oo ku saabsan oo ku saabsan.</text>
+  <text key="ender.console.output_unavailable">Haku soo xiriir oo ay ku saabsan ay ku saabsan.</text>
+  <text key="ender.console.output_write_failed">Shiinaha ah oo ay ka mid ka mid ka mid ka mid ka mid ah.</text>
+</translations>

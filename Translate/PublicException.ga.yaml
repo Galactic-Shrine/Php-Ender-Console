@@ -1,0 +1,6 @@
+ender.console.command_failed: "Theip ar Cheannasaíocht."
+ender.console.command_duplicate: "Tá ordú leis an ainm seo cláraithe cheana féin."
+ender.console.command_name_invalid: "Tá an t-ainm ordaithe neamhbhailí."
+ender.console.option_invalid: "Tá rogha ordú neamhbhailí."
+ender.console.output_unavailable: "Níl an t-aschur ordaithe ar fáil."
+ender.console.output_write_failed: "Ní fhéadfaí an t-aschur ordú a scríobh."

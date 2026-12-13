@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Il comando non è riuscito.</text>
+  <text key="ender.console.command_duplicate">Un comando con questo nome è già registrato.</text>
+  <text key="ender.console.command_name_invalid">Il nome di comando non è valido.</text>
+  <text key="ender.console.option_invalid">Un&#x27;opzione di comando non è valida.</text>
+  <text key="ender.console.output_unavailable">L&#x27;output di comando non è disponibile.</text>
+  <text key="ender.console.output_write_failed">L&#x27;output di comando non poteva essere scritto.</text>
+</translations>

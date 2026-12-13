@@ -1,0 +1,2 @@
+ender.console.unknown_command: "不明なコマンド: {name}"
+ender.console.command_failed: "コマンドの実行に失敗しました。"

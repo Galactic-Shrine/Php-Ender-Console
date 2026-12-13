@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.unknown_command">අතුරුදහන් නියෝගය: {name}</text>
+  <text key="ender.console.command_failed">command අසාර්ථක විය.</text>
+</translations>

@@ -1,0 +1,6 @@
+ender.console.command_failed: "Ukulungiswa."
+ender.console.command_duplicate: "I-Command kunye ne-Name ye-Name ye-Name ye-Name ye-Name ye-Name."
+ender.console.command_name_invalid: "I-Name ye-Command ye-Invalid."
+ender.console.option_invalid: "I-Option ye-Command ye-Invalid ye-Ordle ye-Ordle ye-Ordle ye-Ordle ye-Ordle ye-Ordle ye-Ordle."
+ender.console.output_unavailable: "I-Command output ayikwazi."
+ender.console.output_write_failed: "I-komando ye-output ayikwazi kubandakanya."

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Amri ya kushindwa.</text>
+  <text key="ender.console.command_duplicate">Jina hili tayari limeshahifadhiwa.</text>
+  <text key="ender.console.command_name_invalid">Jina lake la kuzaliwa ni batili.</text>
+  <text key="ender.console.option_invalid">Chaguo la amri ni batili.</text>
+  <text key="ender.console.output_unavailable">Uzalishaji wa bidhaa hauwezi kupatikana.</text>
+  <text key="ender.console.output_write_failed">Hata hivyo, matokeo ya mtihani huo hayakuweza kuandikwa.</text>
+</translations>

@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "L' ordre ha fallat.",
+  "ender.console.command_duplicate": "Ja hi ha una ordre amb aquest nom registrat.",
+  "ender.console.command_name_invalid": "El nom de l' ordre no és vàlid.",
+  "ender.console.option_invalid": "Una opció d' ordre no és vàlida.",
+  "ender.console.output_unavailable": "La sortida de l' ordre no està disponible.",
+  "ender.console.output_write_failed": "No s' ha pogut escriure la sortida de l' ordre."
+}

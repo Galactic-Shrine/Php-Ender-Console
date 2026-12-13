@@ -1,0 +1,6 @@
+ender.console.command_failed: "Ymchwiliad yn defnydd."
+ender.console.command_duplicate: "Mae'r cwsmeriaid gyda'r cwsmeriaid yn cael eu registri."
+ender.console.command_name_invalid: "Mae'r nom i'r cwsmeriaid yn defnydd."
+ender.console.option_invalid: "Mae'r cwsmeriaid yn cael ei ddefnyddio yn y cwsmeriaid."
+ender.console.output_unavailable: "Mae'r ffeil o'r ffeil yn cael ei ddefnyddio."
+ender.console.output_write_failed: "Mae'r ffeil o'r ffeil yn cael ei cael ei ffeil yn cael ei ffeil."

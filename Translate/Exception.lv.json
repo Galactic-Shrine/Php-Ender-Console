@@ -1,0 +1,4 @@
+{
+  "ender.console.unknown_command": "Nezināma komanda: {name}",
+  "ender.console.command_failed": "Komanda neveiksmīga."
+}

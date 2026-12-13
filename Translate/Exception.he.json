@@ -1,0 +1,4 @@
+{
+  "ender.console.unknown_command": "פקודה לא מוכרת: {name}",
+  "ender.console.command_failed": "הפקודה נכשלה."
+}

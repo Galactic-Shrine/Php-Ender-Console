@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Команды негiлi.</text>
+  <text key="ender.console.command_duplicate">Қазіргі таңда бүкіл әлемнің бір-бірінің бір-бірімен танымал.</text>
+  <text key="ender.console.command_name_invalid">Қазіргі уақытта команданың қағидалар негiлiлi.</text>
+  <text key="ender.console.option_invalid">Қазіргі уақытта командалық опциясы негiлiк.</text>
+  <text key="ender.console.output_unavailable">Есімдік командасы қанақтар жоқ.</text>
+  <text key="ender.console.output_write_failed">Есімдіктің командасы қабығы не айтылады.</text>
+</translations>

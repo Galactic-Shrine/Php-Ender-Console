@@ -1,0 +1,6 @@
+ender.console.command_failed: "Lệnh thất bại."
+ender.console.command_duplicate: "Lệnh với tên này đã được đăng ký."
+ender.console.command_name_invalid: "Tên lệnh không hợp lệ."
+ender.console.option_invalid: "Tùy chọn lệnh không hợp lệ."
+ender.console.output_unavailable: "Kết xuất lệnh không sẵn sàng."
+ender.console.output_write_failed: "Không thể ghi kết xuất lệnh."

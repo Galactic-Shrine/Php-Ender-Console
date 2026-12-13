@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Pàirt a tha faill.",
+  "ender.console.command_duplicate": "Tha e a dèanamh a tha e a dèanamh.",
+  "ender.console.command_name_invalid": "Tha e ann an comando an invalid.",
+  "ender.console.option_invalid": "Tha an opts an opts an invalid.",
+  "ender.console.output_unavailable": "Tha i a dèanamh command output.",
+  "ender.console.output_write_failed": "Tha i a dèanamh na h-a dèanamh na h-a dèanamh."
+}

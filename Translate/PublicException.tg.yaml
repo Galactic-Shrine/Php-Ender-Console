@@ -1,0 +1,6 @@
+ender.console.command_failed: "Фармон иҷро нашуд."
+ender.console.command_duplicate: "Фармоне бо ин ном аллакай ба қайд гирифта шудааст."
+ender.console.command_name_invalid: "Номи фармон нодуруст аст."
+ender.console.option_invalid: "Яке аз имконоти фармон нодуруст аст."
+ender.console.output_unavailable: "Натиҷаи фармон дастрас нест."
+ender.console.output_write_failed: "Сабт кардани натиҷаи фармон муяссар нашуд."

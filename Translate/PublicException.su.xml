@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Panglima ieu gagal.</text>
+  <text key="ender.console.command_duplicate">A order kalawan nama ieu geus didaftarkan.</text>
+  <text key="ender.console.command_name_invalid">Nombor pangkalan teu sah.</text>
+  <text key="ender.console.option_invalid">Pilihan komando teu sah.</text>
+  <text key="ender.console.output_unavailable">Komando output teu tersedia.</text>
+  <text key="ender.console.output_write_failed">Ieu mah teu bisa ditulis.</text>
+</translations>

@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "ടീം പരാജയപ്പെട്ടു",
+  "ender.console.command_duplicate": "ഈ പേരിൽ ഒരു ഓർഡർ ഇപ്പോൾ ഓർഡർ ചെയ്യുന്നു.",
+  "ender.console.command_name_invalid": "കോർഡർ പേരു അവിശ്വസനമാണ്.",
+  "ender.console.option_invalid": "ഒരു ഓർഡർ ഓർഡർ തെരഞ്ഞെടുപ്പാണ്.",
+  "ender.console.output_unavailable": "command output ലഭ്യമല്ല.",
+  "ender.console.output_write_failed": "command output എഴുതി ചെയ്യാൻ കഴിയില്ല."
+}

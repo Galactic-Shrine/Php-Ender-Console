@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Ƙungiyar Ƙungiyar</text>
+  <text key="ender.console.command_duplicate">A kan da wannan na&#x27;urorin da wannan na&#x27;urorin da wannan na&#x27;urorin.</text>
+  <text key="ender.console.command_name_invalid">The Order Name ne mai kyau.</text>
+  <text key="ender.console.option_invalid">A kan komando option ne mai kyau.</text>
+  <text key="ender.console.output_unavailable">The komando output ne mai amfani.</text>
+  <text key="ender.console.output_write_failed">The komando output zai iya sauke.</text>
+</translations>

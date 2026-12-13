@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Perintah gagal.</text>
+  <text key="ender.console.command_duplicate">Perintah command dengan nama ini sudah didaftarkan.</text>
+  <text key="ender.console.command_name_invalid">Nama perintah tidak sah.</text>
+  <text key="ender.console.option_invalid">Pilihan perintah tidak sah.</text>
+  <text key="ender.console.output_unavailable">Perintah output tidak tersedia.</text>
+  <text key="ender.console.output_write_failed">Perintah output tidak dapat ditulis.</text>
+</translations>

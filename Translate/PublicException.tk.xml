@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<translations>
+  <text key="ender.console.command_failed">Buýruk ýerine ýetirilmedi.</text>
+  <text key="ender.console.command_duplicate">Bu at bilen buýruk eýýäm hasaba alyndy.</text>
+  <text key="ender.console.command_name_invalid">Buýrugyň ady nädogry.</text>
+  <text key="ender.console.option_invalid">Buýrugyň bir opsiýasy nädogry.</text>
+  <text key="ender.console.output_unavailable">Buýrugyň netijesi elýeterli däl.</text>
+  <text key="ender.console.output_write_failed">Buýrugyň netijesini ýazyp bolmady.</text>
+</translations>

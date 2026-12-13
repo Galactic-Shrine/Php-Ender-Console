@@ -1,0 +1,6 @@
+ender.console.command_failed: "Komanda nepavyko."
+ender.console.command_duplicate: "Vadovybė šiuo vardu jau yra registruota."
+ender.console.command_name_invalid: "Komandos pavadinimas neteisingas."
+ender.console.option_invalid: "A komanda parinktis yra netinkama."
+ender.console.output_unavailable: "@ info: whatsthis"
+ender.console.output_write_failed: "@ info: whatsthis"

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Η εντολή απέτυχε.</text>
+  <text key="ender.console.command_duplicate">Μια εντολή με αυτό το όνομα είναι ήδη καταχωρημένη.</text>
+  <text key="ender.console.command_name_invalid">Το όνομα εντολής δεν είναι έγκυρο.</text>
+  <text key="ender.console.option_invalid">Μια επιλογή εντολής είναι άκυρη.</text>
+  <text key="ender.console.output_unavailable">Η έξοδος της εντολής δεν είναι διαθέσιμη.</text>
+  <text key="ender.console.output_write_failed">Η έξοδος της εντολής δεν μπορεί να γραφτεί.</text>
+</translations>

@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Ny famindrana dia tsy fahombiazan'izany.",
+  "ender.console.command_duplicate": "Ny fandefasana amin'ity anarana ity dia efa voasoratra.",
+  "ender.console.command_name_invalid": "Ny anarany dia tsy misy.",
+  "ender.console.option_invalid": "Ny safidy fanamarinana dia tsy misy.",
+  "ender.console.output_unavailable": "Tsy azo jerena ny fandefasana.",
+  "ender.console.output_write_failed": "Ny famantarana ny famantarana dia tsy azo jerena."
+}

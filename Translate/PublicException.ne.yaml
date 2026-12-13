@@ -1,0 +1,6 @@
+ender.console.command_failed: "कमाण्ड असफल छ ।"
+ender.console.command_duplicate: "यसका नाम र आदेश अब रजिस्टर हुने छ ।"
+ender.console.command_name_invalid: "यो नाम अयोग्य हो ।"
+ender.console.option_invalid: "एक आदेश विकल्प अयोग्य हो ।"
+ender.console.output_unavailable: "कमाण्ड उत्पादन उपलब्ध छैन ।"
+ender.console.output_write_failed: "आदेशको परिणाम लिखित नै हो ।"

@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Komando iku gagal.",
+  "ender.console.command_duplicate": "Pesan kanthi nama iki wis didaftarkan.",
+  "ender.console.command_name_invalid": "Nombongan pangendara iku tidak sah.",
+  "ender.console.option_invalid": "Opsi perintah iku tidak sah.",
+  "ender.console.output_unavailable": "Komando output iku tidak tersedia.",
+  "ender.console.output_write_failed": "Tembok pangkat iku ora bisa ditulis."
+}

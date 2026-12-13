@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "அலுவலகம் நஷ்டம்",
+  "ender.console.command_duplicate": "இந்த பெயரைக் கொண்ட ஒரு கட்டளை இப்போது பதிவு செய்யப்பட்டுள்ளது.",
+  "ender.console.command_name_invalid": "அடையாள அட்டை பெயர் invalid.",
+  "ender.console.option_invalid": "ஒரு கட்டளை விருப்பம் தவறானது.",
+  "ender.console.output_unavailable": "Command output கிடைக்கவில்லை.",
+  "ender.console.output_write_failed": "ஆலோசனை வெளியீடு எழுத முடியாது."
+}

@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Наредбата не успеа.",
+  "ender.console.command_duplicate": "Наредба со ова име веќе е регистрирана.",
+  "ender.console.command_name_invalid": "Името на командата е невалидно.",
+  "ender.console.option_invalid": "Опцијата за команда е невалидна.",
+  "ender.console.output_unavailable": "Излезот на командата не е достапен.",
+  "ender.console.output_write_failed": "Излезот на командата не може да се напише."
+}

@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "command අසාර්ථක විය.",
+  "ender.console.command_duplicate": "මෙම නම සහිත නියෝගය දැනටමත් ලියාපදිංචි වී ඇත.",
+  "ender.console.command_name_invalid": "කොමිසමේ නම අසාර්ථකයි.",
+  "ender.console.option_invalid": "command option එක අසාර්ථකයි.",
+  "ender.console.output_unavailable": "command output එක අතුරුදහන් වේ.",
+  "ender.console.output_write_failed": "command output එකක් ලියන්න බැරි වුණා."
+}

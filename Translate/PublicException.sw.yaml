@@ -1,0 +1,6 @@
+ender.console.command_failed: "Amri ya kushindwa."
+ender.console.command_duplicate: "Jina hili tayari limeshahifadhiwa."
+ender.console.command_name_invalid: "Jina lake la kuzaliwa ni batili."
+ender.console.option_invalid: "Chaguo la amri ni batili."
+ender.console.output_unavailable: "Uzalishaji wa bidhaa hauwezi kupatikana."
+ender.console.output_write_failed: "Hata hivyo, matokeo ya mtihani huo hayakuweza kuandikwa."

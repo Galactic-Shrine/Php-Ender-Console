@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tg" datatype="plaintext" original="Console">
+    <body>
+      <trans-unit id="ender.console.commands">
+        <source>ender.console.commands</source>
+        <target>Фармонҳои Ender:</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

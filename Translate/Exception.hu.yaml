@@ -1,0 +1,2 @@
+ender.console.unknown_command: "Ismeretlen parancsnokság: {name}"
+ender.console.command_failed: "A parancs sikertelen."

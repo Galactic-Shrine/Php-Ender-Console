@@ -1,0 +1,6 @@
+ender.console.command_failed: "کمانڈ ناکام ہوئی."
+ender.console.command_duplicate: "اس نام کا کمانڈ پہلے ہی درج شدہ ہے."
+ender.console.command_name_invalid: "کمانڈ کا نام بے نام ہے."
+ender.console.option_invalid: "ایک حکم غیر قانونی ہے."
+ender.console.output_unavailable: "کمانڈ غیر مصدقہ ہے."
+ender.console.output_write_failed: "کمانڈ برآمد نہ ہو سکی۔"

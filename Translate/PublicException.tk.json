@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Buýruk ýerine ýetirilmedi.",
+  "ender.console.command_duplicate": "Bu at bilen buýruk eýýäm hasaba alyndy.",
+  "ender.console.command_name_invalid": "Buýrugyň ady nädogry.",
+  "ender.console.option_invalid": "Buýrugyň bir opsiýasy nädogry.",
+  "ender.console.output_unavailable": "Buýrugyň netijesi elýeterli däl.",
+  "ender.console.output_write_failed": "Buýrugyň netijesini ýazyp bolmady."
+}

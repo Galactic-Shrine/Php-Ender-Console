@@ -1,0 +1,6 @@
+ender.console.command_failed: "Командование провалилось."
+ender.console.command_duplicate: "Командование с таким названием уже зарегистрировано."
+ender.console.command_name_invalid: "Имя команды недействительно."
+ender.console.option_invalid: "Командный вариант недействителен."
+ender.console.output_unavailable: "Командный выход недоступен."
+ender.console.output_write_failed: "Командный вывод не мог быть написан."

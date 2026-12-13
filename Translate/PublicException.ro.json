@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Comanda a eşuat.",
+  "ender.console.command_duplicate": "O comandă cu acest nume este deja înregistrată.",
+  "ender.console.command_name_invalid": "Numele de comandă este invalid.",
+  "ender.console.option_invalid": "O opţiune de comandă e invalidă.",
+  "ender.console.output_unavailable": "Ieșirea comenzii nu este disponibilă.",
+  "ender.console.output_write_failed": "Ieșirea comenzii nu a putut fi scrisă."
+}

@@ -1,0 +1,2 @@
+ender.console.unknown_command: "Ordre desconeguda: {name}"
+ender.console.command_failed: "L' ordre ha fallat."

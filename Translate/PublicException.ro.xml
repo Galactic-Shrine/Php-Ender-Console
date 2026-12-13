@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Comanda a eşuat.</text>
+  <text key="ender.console.command_duplicate">O comandă cu acest nume este deja înregistrată.</text>
+  <text key="ender.console.command_name_invalid">Numele de comandă este invalid.</text>
+  <text key="ender.console.option_invalid">O opţiune de comandă e invalidă.</text>
+  <text key="ender.console.output_unavailable">Ieșirea comenzii nu este disponibilă.</text>
+  <text key="ender.console.output_write_failed">Ieșirea comenzii nu a putut fi scrisă.</text>
+</translations>

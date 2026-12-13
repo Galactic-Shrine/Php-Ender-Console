@@ -1,0 +1,6 @@
+ender.console.command_failed: "Command არ გაკეთებულა."
+ender.console.command_duplicate: "ამ სახელწოდებით მოწყობილობები უკვე ჩაწერილი."
+ender.console.command_name_invalid: "დასახელება არ არის invalid."
+ender.console.option_invalid: "მოწყობილობები მოწყობილობები არასოდეს არასოდეს არასოდეს არასოდეს."
+ender.console.output_unavailable: "Command output არ არის გათვალისწინებული."
+ender.console.output_write_failed: "Command output არ შეგიძლიათ გააკეთოთ."

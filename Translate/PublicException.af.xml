@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Kommandie misluk.</text>
+  <text key="ender.console.command_duplicate">&#x27;N bevel met hierdie naam is reeds geregistreer.</text>
+  <text key="ender.console.command_name_invalid">Die naam van die bevel is vals.</text>
+  <text key="ender.console.option_invalid">&#x27;N Command-opsie is onvoldoende.</text>
+  <text key="ender.console.output_unavailable">Die beveluitgang is nie beskikbaar nie.</text>
+  <text key="ender.console.output_write_failed">Die beveluitgang kan nie geskryf word nie.</text>
+</translations>

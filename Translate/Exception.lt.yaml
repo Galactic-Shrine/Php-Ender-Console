@@ -1,0 +1,2 @@
+ender.console.unknown_command: "Nežinoma komanda: {name}"
+ender.console.command_failed: "Komanda nepavyko."

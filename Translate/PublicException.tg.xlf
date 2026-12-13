@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tg" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.console.command_failed">
+        <source>ender.console.command_failed</source>
+        <target>Фармон иҷро нашуд.</target>
+      </trans-unit>
+      <trans-unit id="ender.console.command_duplicate">
+        <source>ender.console.command_duplicate</source>
+        <target>Фармоне бо ин ном аллакай ба қайд гирифта шудааст.</target>
+      </trans-unit>
+      <trans-unit id="ender.console.command_name_invalid">
+        <source>ender.console.command_name_invalid</source>
+        <target>Номи фармон нодуруст аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.console.option_invalid">
+        <source>ender.console.option_invalid</source>
+        <target>Яке аз имконоти фармон нодуруст аст.</target>
+      </trans-unit>
+      <trans-unit id="ender.console.output_unavailable">
+        <source>ender.console.output_unavailable</source>
+        <target>Натиҷаи фармон дастрас нест.</target>
+      </trans-unit>
+      <trans-unit id="ender.console.output_write_failed">
+        <source>ender.console.output_write_failed</source>
+        <target>Сабт кардани натиҷаи фармон муяссар нашуд.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

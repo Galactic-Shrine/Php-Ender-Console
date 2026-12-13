@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">কমান্ড ব্যর্থ।</text>
+  <text key="ender.console.command_duplicate">এই নামের একটি কমান্ড আগে থেকেই নিবন্ধন করা হয়েছে ।</text>
+  <text key="ender.console.command_name_invalid">কমান্ডের নাম বৈধ নয়।</text>
+  <text key="ender.console.option_invalid">কমান্ডের বিকল্প বৈধ নয়।</text>
+  <text key="ender.console.output_unavailable">কমান্ড আউটপুট উপলব্ধ নয় ।</text>
+  <text key="ender.console.output_write_failed">কমান্ডের আউটপুট লেখা সম্ভব হয়নি ।</text>
+</translations>

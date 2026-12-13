@@ -1,0 +1,6 @@
+ender.console.command_failed: "አቅርቦት አቅርቦት ይሰጣል."
+ender.console.command_duplicate: "ይህ ምልክት ጋር አንድ ምልክት የተመሠረተ ነው."
+ender.console.command_name_invalid: "የኮምፒውተር ምልክት አግኝቷል."
+ender.console.option_invalid: "የኮምፒት 옵션 አግኝቷል."
+ender.console.output_unavailable: "የኮምፒት ምርት ማግኘት አይችልም."
+ender.console.output_write_failed: "የኮምፒውተር ማረፊያ ሊሆን ይችላል አይደለም."

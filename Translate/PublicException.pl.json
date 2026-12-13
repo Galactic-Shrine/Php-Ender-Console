@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "Dowództwo nie powiodło się.",
+  "ender.console.command_duplicate": "Polecenie o tej nazwie jest już zarejestrowane.",
+  "ender.console.command_name_invalid": "Nazwa komendy jest nieprawidłowa.",
+  "ender.console.option_invalid": "Opcja polecenia jest nieprawidłowa.",
+  "ender.console.output_unavailable": "Wyjście poleceń jest niedostępne.",
+  "ender.console.output_write_failed": "Nie można zapisać wyjścia komendy."
+}

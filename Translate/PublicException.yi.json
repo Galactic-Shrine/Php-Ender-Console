@@ -1,0 +1,8 @@
+{
+  "ender.console.command_failed": "צו צו נעלם.",
+  "ender.console.command_duplicate": "עס איז געגרינדעט אין די שם.",
+  "ender.console.command_name_invalid": "דער שמו אין אפקט.",
+  "ender.console.option_invalid": "אפשרות צו אַ פעלן אין פעלן.",
+  "ender.console.output_unavailable": "דער פאַטע אין די פאַטע.",
+  "ender.console.output_write_failed": "אין די קייט צו די קייט צו די קייט."
+}

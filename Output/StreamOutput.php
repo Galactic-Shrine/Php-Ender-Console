@@ -9,6 +9,8 @@
  */
 namespace GalacticShrine\Ender\Console\Output;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
+
 /** 
  * Streams provided by the caller; STDOUT/STDERR are optional for testability.
  * 
@@ -21,7 +23,10 @@ final class StreamOutput implements OutputInterface {
 
         if (!is_resource($Standard) || !is_resource($Error)) {
 
-            throw new \InvalidArgumentException('StreamOutput expects writable streams.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('StreamOutput expects writable streams.'),
+                'ender.console.output_unavailable',
+            );
         }
     }
 
@@ -31,7 +36,10 @@ final class StreamOutput implements OutputInterface {
 
         if ($Written === false || $Written !== strlen($Text)) {
 
-            throw new \RuntimeException('Could not write to console stream.');
+            throw ExceptionMessages::Attach(
+                new \RuntimeException('Could not write to console stream.'),
+                'ender.console.output_write_failed',
+            );
         }
     }
 

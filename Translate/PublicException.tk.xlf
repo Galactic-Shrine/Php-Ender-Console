@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="tk" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.console.command_failed">
+        <source>ender.console.command_failed</source>
+        <target>Buýruk ýerine ýetirilmedi.</target>
+      </trans-unit>
+      <trans-unit id="ender.console.command_duplicate">
+        <source>ender.console.command_duplicate</source>
+        <target>Bu at bilen buýruk eýýäm hasaba alyndy.</target>
+      </trans-unit>
+      <trans-unit id="ender.console.command_name_invalid">
+        <source>ender.console.command_name_invalid</source>
+        <target>Buýrugyň ady nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.console.option_invalid">
+        <source>ender.console.option_invalid</source>
+        <target>Buýrugyň bir opsiýasy nädogry.</target>
+      </trans-unit>
+      <trans-unit id="ender.console.output_unavailable">
+        <source>ender.console.output_unavailable</source>
+        <target>Buýrugyň netijesi elýeterli däl.</target>
+      </trans-unit>
+      <trans-unit id="ender.console.output_write_failed">
+        <source>ender.console.output_write_failed</source>
+        <target>Buýrugyň netijesini ýazyp bolmady.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

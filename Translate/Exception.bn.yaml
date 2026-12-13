@@ -1,0 +1,2 @@
+ender.console.unknown_command: "অজ্ঞাত অর্ডার: {name}"
+ender.console.command_failed: "কমান্ড ব্যর্থ।"

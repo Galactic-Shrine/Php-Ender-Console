@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">N&#x27;ihi na mmanụ na-ekwu.</text>
+  <text key="ender.console.command_duplicate">N&#x27;ihi na a na-akpọ na nke a ime na-akpọ na-akpọ.</text>
+  <text key="ender.console.command_name_invalid">N&#x27;ihi na ọ bụrụ na ọ na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ.</text>
+  <text key="ender.console.option_invalid">Ọzọkwa, a command option bụ na-anọgide.</text>
+  <text key="ender.console.output_unavailable">The order output is unavailable.</text>
+  <text key="ender.console.output_write_failed">The output of command na-enye ike na-ekwu.</text>
+</translations>

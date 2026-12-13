@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.console.command_failed">Dowództwo nie powiodło się.</text>
+  <text key="ender.console.command_duplicate">Polecenie o tej nazwie jest już zarejestrowane.</text>
+  <text key="ender.console.command_name_invalid">Nazwa komendy jest nieprawidłowa.</text>
+  <text key="ender.console.option_invalid">Opcja polecenia jest nieprawidłowa.</text>
+  <text key="ender.console.output_unavailable">Wyjście poleceń jest niedostępne.</text>
+  <text key="ender.console.output_write_failed">Nie można zapisać wyjścia komendy.</text>
+</translations>
